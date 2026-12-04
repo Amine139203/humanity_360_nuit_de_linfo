@@ -1,0 +1,15 @@
+<!-- À coller dans index.html (par ex. avant la section Contact) -->
+<section id="copilote" aria-labelledby="copilote-title" class="section">
+  <h2 id="copilote-title">Votre copilote du musée</h2>
+  <p>Un assistant IA ciblé : il vous aide à trouver la salle qui vous intéresse, répond à partir des collections réelles du musée et vous dit quand il n’est pas sûr. Si l’IA est indisponible, le musée reste entièrement utilisable.</p>
+  <p>
+    <button type="button" class="btn-explore" id="openCopilot" aria-haspopup="dialog">Ouvrir le copilote</button>
+    <a href="copilote.html">Comment marche notre copilote ?</a>
+  </p>
+</section>
+<script>
+  /* Le bouton réutilise le bouton flottant existant (ai-widget.js) */
+  document.getElementById("openCopilot").addEventListener("click", function () {
+    document.getElementById("aiFab").click();
+  });
+</script>

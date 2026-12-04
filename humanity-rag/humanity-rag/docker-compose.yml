@@ -1,0 +1,15 @@
+services:
+  humanity-rag:
+    build: .
+    ports: ["5000:5000"]
+    env_file: .env
+    environment:
+      BACKEND_API: http://host.docker.internal:3000
+    volumes:
+      - chroma:/src/chroma_db
+      - ollama:/root/.ollama
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    # GPU optionnel : deploy.resources.reservations.devices (driver nvidia)
+volumes:
+  chroma:
+  ollama:

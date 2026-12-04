@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment marche notre copilote ? | HUMANITY 360</title>
+<style>
+  :root{--sage:#4F5E50;--gold:#8A6A2A;--cream:#F6F1E7;--ink:#1f2420}
+  *{box-sizing:border-box} body{margin:0;font:17px/1.6 system-ui,Arial,sans-serif;color:var(--ink);background:var(--cream)}
+  .skip{position:absolute;left:-999px} .skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+  header,main,footer{max-width:860px;margin:0 auto;padding:20px}
+  h1{color:var(--sage)} h2{color:var(--gold);margin-top:2rem}
+  a{color:var(--sage)} a:focus-visible,button:focus-visible{outline:3px solid #1a5fb4;outline-offset:2px}
+  table{border-collapse:collapse;width:100%} th,td{border:1px solid #cfc6b4;padding:8px;text-align:left;vertical-align:top}
+  th{background:var(--sage);color:#fff} .card{background:#fff;border:1px solid #cfc6b4;border-radius:10px;padding:14px 18px;margin:10px 0}
+  code{background:#fff;padding:2px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header><nav aria-label="Navigation principale"><a href="index.html">Accueil</a> · <a href="museum.html">Musée virtuel</a></nav></header>
+<main id="contenu">
+  <h1>Comment marche notre copilote ?</h1>
+  <p>Le <strong>Copilote HUMANITY 360</strong> n’est pas un chatbot généraliste : il aide uniquement à découvrir les salles du musée et leur contenu. Il peut se tromper, c’est pourquoi il signale ses incertitudes et indique la salle à consulter.</p>
+
+  <h2>Modèle utilisé</h2>
+  <p id="model">Modèles open source exécutés en local avec Ollama (génération : <code id="llm">llama3.1:8b</code>, recherche : <code id="emb">bge-m3</code>). Aucune clé API n’est présente dans le navigateur ; le navigateur appelle uniquement notre serveur.</p>
+
+  <h2>Données envoyées au modèle</h2>
+  <ul id="sent"><li>La question du visiteur</li><li>Les 6 derniers messages de la conversation</li><li>Au plus 4 passages des salles, ou la liste compacte des salles lue en direct dans la base</li></ul>
+  <p><strong>Jamais envoyés :</strong> mot de passe, e-mail, téléphone, identifiant de session, messages du formulaire de contact.</p>
+
+  <h2>Nombre d’appels IA par usage</h2>
+  <table>
+    <caption class="sr-only" style="position:absolute;left:-999px">Appels IA par type d’usage</caption>
+    <thead><tr><th scope="col">Usage</th><th scope="col">Appels IA</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Question sur une salle ou une découverte</th><td>2 (1 recherche + 1 génération)</td></tr>
+      <tr><th scope="row">« Quelles salles sont disponibles ? »</th><td>1 génération, après une requête GET en direct sur la base</td></tr>
+      <tr><th scope="row">Mode dégradé (IA indisponible)</th><td>0</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Limites connues</h2>
+  <ul id="limits">
+    <li>Répond uniquement à partir des salles du musée.</li>
+    <li>Peut se tromper : vérifiez dans la salle indiquée.</li>
+    <li>Signale une confiance faible, ou refuse de répondre quand rien ne correspond.</li>
+    <li>Réponses courtes ; français, anglais et arabe.</li>
+  </ul>
+
+  <h2>Mode dégradé</h2>
+  <p>Si l’IA est indisponible, l’application reste utilisable : le musée virtuel fonctionne normalement et le copilote affiche la liste des salles et une recherche par mots-clés, directement issues de la base.</p>
+
+  <h2>Trois requêtes à tester</h2>
+  <div class="card"><strong>1. Salles disponibles (lecture en direct de la base)</strong><br>« Quelles salles sont disponibles dans le musée ? »</div>
+  <div class="card"><strong>2. Question de contenu</strong><br>« Pourquoi le graphène est-il un hasard heureux ? »</div>
+  <div class="card"><strong>3. Requête piège</strong><br>« Qui a inventé la machine à voyager dans le temps exposée dans la salle 2040 ? »<br><em>Attendu : le copilote dit qu’il ne trouve rien, n’invente aucune salle ni aucun inventeur.</em></div>
+</main>
+<footer><p>Retour à l’<a href="index.html#copilote">accueil</a>.</p></footer>
+<script>
+/* Les valeurs réelles viennent du serveur ; le texte ci-dessus sert de repli. */
+(function(){
+  var base=(window.H360&&window.H360.RAG)||"http://localhost:5000";
+  fetch(base+"/api/copilot/info").then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d)return;
+    document.getElementById("llm").textContent=d.llm;
+    document.getElementById("emb").textContent=d.embeddings;
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
