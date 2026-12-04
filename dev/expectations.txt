@@ -1,0 +1,1 @@
+the user set a reminder the Ai agent remind the user before 10min of the time on whatsapp and telegram and give him the link to check the task.

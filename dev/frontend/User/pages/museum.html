@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salles d'Exposition | HUMANITY 360</title>
+    <script src="../assets/js/auth-guard.js"></script>
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/museum.css">
+    
+    <!-- Scripts globaux (Config + Navbar) -->
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/nav-auth.js" defer></script>
+</head>
+<body>
+    
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="HUMANITY 360 - Accueil">
+                <span class="brand-mark">360</span>
+                <span>HUMANITY<span> 360</span></span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#museum">A propos</a>
+                <a href="index.html#rooms">Les salles</a>
+                <a href="index.html#news">Actualités</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="museum.html" class="active">Musée Virtuel</a>
+            </nav>
+            
+            <!-- Le conteneur dynamique pour l'auth -->
+            <div class="nav-actions" id="navActions"></div>
+            
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="museum-section">
+            <div class="museum-layout">
+                <aside class="museum-sidebar">
+                    <h3 class="sidebar-title">Catégories</h3>
+                    <ul class="filter-list">
+                        <li><button class="filter-btn active" data-filter="all">Toutes les salles</button></li>
+                        <li><button class="filter-btn" data-filter="science">Science & Discovery</button></li>
+                        <li><button class="filter-btn" data-filter="technology">Technology & Innovation</button></li>
+                        <li><button class="filter-btn" data-filter="sports">Sports & Records</button></li>
+                        <li><button class="filter-btn" data-filter="medicine">Medicine & Health</button></li>
+                        <li><button class="filter-btn" data-filter="art">Art & Architecture</button></li>
+                        <li><button class="filter-btn" data-filter="heroes">Human Heroes</button></li>
+                    </ul>
+                </aside>
+
+                <div class="museum-content">
+                    <div class="museum-header">
+                        <h1 id="currentFilterTitle">Toutes les salles</h1>
+                        <p id="roomCount">Chargement...</p>
+                    </div>
+
+                    <div class="museum-grid" id="museumGrid">
+                        <p class="loading">Chargement des salles...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="ai-fab" id="aiFab" type="button" aria-haspopup="dialog" aria-controls="aiOverlay" aria-label="Ouvrir le guide IA">
+        <span class="ai-fab-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2z"/><path d="M19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z"/></svg>
+        </span>
+        <span class="ai-fab-label">Guide IA</span>
+    </button>
+
+    <!-- Scripts de page -->
+    <script src="../assets/js/ai-widget.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/museum.js"></script>
+</body>
+</html>

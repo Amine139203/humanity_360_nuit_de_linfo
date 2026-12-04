@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salle | HUMANITY 360</title>
+    <title>Albert Einstein — Theory of Relativity | HUMANITY 360</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/details.css">
+    <script src="../assets/js/config.js"></script>
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="HUMANITY 360 - Accueil">
+                <span class="brand-mark">360</span>
+                <span>HUMANITY<span> 360</span></span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#museum">A propos</a>
+                <a href="index.html#rooms">Les salles</a>
+                <a href="index.html#news">Actualités</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="museum.html" class="active">Musée Virtuel</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="auth.html" class="btn-login">Connexion <span>→</span></a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="details-section">
+        <div class="container">
+            <a href="museum.html" class="back-link">← Retour aux salles</a>
+            <div id="roomPage">
+                <p class="loading">Chargement de la salle...</p>
+            </div>
+        </div>
+    </main>
+    <button class="ai-fab" id="aiFab" type="button" aria-haspopup="dialog" aria-controls="aiOverlay" aria-label="Ouvrir le guide IA">
+    <span class="ai-fab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2z"/><path d="M19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z"/></svg>
+    </span>
+    <span class="ai-fab-label">Guide IA</span>
+</button>
+
+<script src="../assets/js/ai-widget.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/details.js"></script>
+</body>
+</html>

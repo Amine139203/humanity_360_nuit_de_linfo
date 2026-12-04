@@ -1,0 +1,1452 @@
+[
+  {
+    "title": "Le Graphène : la feuille de carbone qui allait tout changer",
+    "slug": "graphene-feuille-carbone",
+    "category": "science",
+    "year": 2010,
+    "period": "2004–2010",
+    "figure": "Andre Geim & Konstantin Novoselov",
+    "achievement": "Isoler une matière d'un seul atome d'épaisseur, plus résistante que l'acier",
+    "shortDescription": "En isolant une simple couche de carbone avec du ruban adhésif, deux physiciens ont ouvert la voie à une révolution des matériaux, récompensée par le prix Nobel en 2010.",
+    "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "hasard-heureux",
+      "nobel",
+      "materiaux"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 1,
+    "content": {
+      "history": "En 2004, Andre Geim et Konstantin Novoselov, de l'Université de Manchester, cherchent à isoler des couches ultra-fines de graphite. La légende raconte qu'ils ont utilisé du ruban adhésif ordinaire pour peler le graphite jusqu'à obtenir une seule couche d'atomes de carbone. Ce « hasard heureux » a donné naissance au graphène, un matériau aux propriétés extraordinaires.",
+      "discoveries": [
+        {
+          "title": "Un matériau aux propriétés uniques",
+          "description": "Le graphène est 200 fois plus résistant que l'acier, conducteur d'électricité et de chaleur, et transparent. Il est aussi le matériau le plus fin connu : un seul atome d'épaisseur.",
+          "highlight": false,
+          "equation": null
+        },
+        {
+          "title": "Prix Nobel de Physique 2010",
+          "description": "Andre Geim et Konstantin Novoselov reçoivent le prix Nobel pour leurs expériences révolutionnaires sur ce matériau bidimensionnel.",
+          "highlight": true,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Électronique flexible et ultra-rapide",
+        "Batteries et supercondensateurs plus performants",
+        "Filtration de l'eau et dessalement",
+        "Matériaux composites pour l'aéronautique"
+      ],
+      "legacy": "Le graphène a ouvert la voie à toute une famille de matériaux 2D (silicène, phosphorène, dichalcogénures de métaux de transition), dont les applications continuent d'émerger aujourd'hui.",
+      "sources": [
+        {
+          "label": "Prix Nobel de Physique 2010",
+          "url": "https://www.nobelprize.org/prizes/physics/2010/summary/"
+        },
+        {
+          "label": "Nature — Electric Field Effect in Atomically Thin Carbon Films",
+          "url": "https://www.nature.com/articles/nature04233"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "En quelle année Andre Geim et Konstantin Novoselov ont-ils reçu le prix Nobel pour le graphène ?",
+        "options": [
+          "2004",
+          "2010",
+          "2015"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Combien d'atomes d'épaisseur possède une feuille de graphène ?",
+        "options": [
+          "Un seul",
+          "Dix",
+          "Cent"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Le Boson de Higgs : la particule qui donne sa masse à l'univers",
+    "slug": "boson-higgs-particule-masse",
+    "category": "science",
+    "year": 2012,
+    "period": "1964–2012",
+    "figure": "Peter Higgs, François Englert & le CERN",
+    "achievement": "Découvrir la particule manquante du Modèle Standard, 48 ans après sa prédiction théorique",
+    "shortDescription": "Le 4 juillet 2012, le CERN annonce la découverte du boson de Higgs, confirmant la théorie qui explique pourquoi les particules ont une masse.",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "nobel",
+      "physique",
+      "cern"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 2,
+    "content": {
+      "history": "En 1964, Peter Higgs et François Englert proposent indépendamment un mécanisme expliquant comment les particules élémentaires acquièrent une masse. Pendant près de 50 ans, cette théorie reste sans preuve expérimentale. Il faut attendre la mise en service du Grand Collisionneur de Hadrons (LHC) au CERN pour traquer la particule insaisissable.",
+      "discoveries": [
+        {
+          "title": "La découverte du boson de Higgs",
+          "description": "Les expériences ATLAS et CMS du LHC détectent une nouvelle particule d'une masse d'environ 125 GeV, compatible avec le boson de Higgs prédit par la théorie.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Le mécanisme de Brout-Englert-Higgs",
+          "description": "Ce mécanisme explique comment le champ de Higgs imprègne l'univers et confère une masse aux particules qui interagissent avec lui.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Confirmation du Modèle Standard de la physique des particules",
+        "Prix Nobel de Physique 2013 pour Higgs et Englert",
+        "Ouverture de nouvelles questions sur la physique au-delà du Modèle Standard",
+        "Développement de technologies (détecteurs, aimants supraconducteurs, informatique distribuée)"
+      ],
+      "legacy": "La découverte du boson de Higgs est l'une des plus grandes réussites scientifiques du XXIe siècle, couronnant des décennies de recherche théorique et expérimentale.",
+      "sources": [
+        {
+          "label": "CERN — The Higgs Boson",
+          "url": "https://home.cern/science/physics/higgs-boson"
+        },
+        {
+          "label": "Prix Nobel de Physique 2013",
+          "url": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "En quelle année le boson de Higgs a-t-il été découvert ?",
+        "options": [
+          "2008",
+          "2012",
+          "2015"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Quel accélérateur de particules a permis cette découverte ?",
+        "options": [
+          "Le LHC au CERN",
+          "Le Tevatron",
+          "Le SLAC"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "CRISPR-Cas9 : les ciseaux moléculaires qui réécrivent l'ADN",
+    "slug": "crispr-cas9-ciseaux-moleculaires",
+    "category": "medicine",
+    "year": 2012,
+    "period": "2012–2023",
+    "figure": "Jennifer Doudna & Emmanuelle Charpentier",
+    "achievement": "Inventer un outil capable de modifier le génome avec une précision chirurgicale",
+    "shortDescription": "CRISPR-Cas9 permet de couper et modifier l'ADN à volonté. Une révolution biologique récompensée par le prix Nobel de Chimie 2020.",
+    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "nobel",
+      "genetique",
+      "medecine"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 3,
+    "content": {
+      "history": "En 2012, Jennifer Doudna et Emmanuelle Charpentier publient une méthode révolutionnaire inspirée du système immunitaire des bactéries. CRISPR-Cas9 agit comme une paire de ciseaux moléculaires capable de couper l'ADN à un endroit précis, puis de le réparer ou de le modifier.",
+      "discoveries": [
+        {
+          "title": "Un outil universel d'édition génétique",
+          "description": "CRISPR-Cas9 peut être programmé pour cibler n'importe quelle séquence d'ADN, ouvrant la voie à des traitements contre des maladies génétiques, des cancers et des maladies infectieuses.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Première thérapie approuvée (2023)",
+          "description": "En 2023, la première thérapie basée sur CRISPR est approuvée pour traiter la drépanocytose, corrigeant le défaut génétique à la source.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Traitement de maladies génétiques (drépanocytose, bêta-thalassémie)",
+        "Recherche sur le cancer et les maladies héréditaires",
+        "Amélioration des cultures agricoles",
+        "Débats éthiques majeurs sur l'édition du génome humain"
+      ],
+      "legacy": "CRISPR a transformé la biologie en un outil modifiable et programmable, ouvrant une nouvelle ère de la médecine de précision.",
+      "sources": [
+        {
+          "label": "Prix Nobel de Chimie 2020",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/"
+        },
+        {
+          "label": "Science — A Programmable Dual-RNA–Guided DNA Endonuclease",
+          "url": "https://www.science.org/doi/10.1126/science.1225829"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qui a reçu le prix Nobel de Chimie 2020 pour CRISPR-Cas9 ?",
+        "options": [
+          "Jennifer Doudna et Emmanuelle Charpentier",
+          "Francis Collins et Craig Venter",
+          "Katalin Karikó et Drew Weissman"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quelle maladie a été la première traitée par une thérapie CRISPR approuvée ?",
+        "options": [
+          "La mucoviscidose",
+          "La drépanocytose",
+          "La maladie de Huntington"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "title": "Les vaccins ARNm : une révolution en moins d'un an",
+    "slug": "vaccins-arnm-revolution",
+    "category": "medicine",
+    "year": 2020,
+    "period": "2020–2023",
+    "figure": "Katalin Karikó & Drew Weissman",
+    "achievement": "Développer une technologie vaccinale en un temps record et sauver des millions de vies",
+    "shortDescription": "Grâce à des décennies de recherche fondamentale, les vaccins à ARN messager ont été développés, testés et autorisés en moins d'un an contre la COVID-19.",
+    "image": "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "nobel",
+      "pandemie",
+      "sante-publique"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 4,
+    "content": {
+      "history": "Katalin Karikó et Drew Weissman ont passé des décennies à étudier l'ARN messager, malgré le scepticisme de leurs pairs. Leur découverte clé — modifier les nucléosides pour éviter une réponse immunitaire excessive — a rendu les vaccins ARNm viables. En 2020, face à la pandémie de COVID-19, cette technologie a permis de développer des vaccins en moins d'un an.",
+      "discoveries": [
+        {
+          "title": "La modification des nucléosides",
+          "description": "Karikó et Weissman découvrent que remplacer l'uridine par la pseudouridine dans l'ARNm réduit l'inflammation et augmente la production de protéines.",
+          "highlight": false,
+          "equation": null
+        },
+        {
+          "title": "Vaccins COVID-19 (2020)",
+          "description": "Pfizer-BioNTech et Moderna utilisent la technologie ARNm pour créer des vaccins efficaces contre le SARS-CoV-2 en un temps record.",
+          "highlight": true,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Des millions de vies sauvées pendant la pandémie",
+        "Nouvelle plateforme vaccinale pour le futur (grippe, cancer, VIH)",
+        "Prix Nobel de Médecine 2023 pour Karikó et Weissman",
+        "Accélération de la recherche sur les thérapies ARNm"
+      ],
+      "legacy": "Les vaccins ARNm ont prouvé qu'une technologie longtemps ignorée pouvait changer le cours d'une pandémie et ouvrir la voie à des traitements personnalisés.",
+      "sources": [
+        {
+          "label": "Prix Nobel de Médecine 2023",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/summary/"
+        },
+        {
+          "label": "Nature — Suppression of RNA Recognition by Toll-like Receptors",
+          "url": "https://www.nature.com/articles/ni.1813"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qui a reçu le prix Nobel de Médecine 2023 pour les vaccins ARNm ?",
+        "options": [
+          "Katalin Karikó et Drew Weissman",
+          "Jennifer Doudna et Emmanuelle Charpentier",
+          "Albert Bourla et Stéphane Bancel"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "En quelle année les premiers vaccins ARNm contre la COVID-19 ont-ils été autorisés ?",
+        "options": [
+          "2019",
+          "2020",
+          "2021"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "title": "L'iPhone et la révolution du smartphone",
+    "slug": "iphone-revolution-smartphone",
+    "category": "technology",
+    "year": 2007,
+    "period": "2007–2020",
+    "figure": "Steve Jobs & Apple",
+    "achievement": "Mettre un ordinateur dans la poche de milliards de personnes",
+    "shortDescription": "En 2007, Apple lance l'iPhone : un écran tactile, un accès à Internet et des applications. Il transforme notre façon de communiquer, de travailler et de vivre.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "invention",
+      "economie-numerique",
+      "quotidien"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 5,
+    "content": {
+      "history": "Le 29 juin 2007, Apple commercialise l'iPhone. Ce n'est pas le premier smartphone, mais il impose un nouveau standard : un écran tactile capacitif, une interface fluide et un écosystème d'applications. En quelques années, le smartphone devient l'objet le plus personnel et le plus utilisé de l'histoire.",
+      "discoveries": [
+        {
+          "title": "L'écran tactile multipoint",
+          "description": "L'iPhone popularise les écrans tactiles capacitives multipoint, permettant des gestes naturels (pincer, glisser) qui remplacent le stylet et le clavier physique.",
+          "highlight": false,
+          "equation": null
+        },
+        {
+          "title": "L'App Store (2008)",
+          "description": "L'ouverture de l'App Store crée une nouvelle économie : des millions de développeurs peuvent distribuer leurs applications, donnant naissance à des géants comme Uber, Instagram ou Spotify.",
+          "highlight": true,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Plus de 3 milliards d'iPhone vendus depuis 2007",
+        "Naissance de l'économie des applications (1 300 milliards de dollars de ventes en 2024)",
+        "Transformation de la photographie, de la navigation, du commerce et des relations sociales",
+        "Accès à Internet pour des milliards de personnes dans le monde"
+      ],
+      "legacy": "L'iPhone a fait du smartphone le couteau suisse du XXIe siècle, fusionnant téléphone, appareil photo, GPS, ordinateur et moyen de paiement en un seul objet.",
+      "sources": [
+        {
+          "label": "Apple — iPhone",
+          "url": "https://www.apple.com/iphone/"
+        },
+        {
+          "label": "Anadolu Agency — 25 years that reshaped how humanity lives",
+          "url": "https://www.aa.com.tr/en/artificial-intelligence/year-ender-from-millennium-bug-to-age-of-ai-25-years-that-reshaped-how-humanity-lives-and-works/3779949"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "En quelle année l'iPhone a-t-il été lancé ?",
+        "options": [
+          "2005",
+          "2007",
+          "2010"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Qu'est-ce qui a été lancé en 2008 et a créé l'économie des applications ?",
+        "options": [
+          "L'App Store",
+          "iTunes",
+          "Le premier iPad"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "AlphaGo : l'IA qui a battu le champion du monde de Go",
+    "slug": "alphago-ia-go",
+    "category": "technology",
+    "year": 2016,
+    "period": "2016",
+    "figure": "DeepMind (Google)",
+    "achievement": "Battre un champion du monde de Go, un exploit jugé impossible avant 2025",
+    "shortDescription": "En 2016, l'IA AlphaGo de DeepMind bat Lee Sedol, l'un des meilleurs joueurs de Go au monde. Une étape majeure vers l'intelligence artificielle générale.",
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "ia",
+      "deepmind",
+      "jeu"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 6,
+    "content": {
+      "history": "Le Go est un jeu millénaire réputé pour sa complexité : plus de positions possibles que d'atomes dans l'univers observable. On pensait qu'il faudrait des décennies avant qu'une IA ne batte un humain. En mars 2016, AlphaGo, développé par DeepMind, défie Lee Sedol, 18 fois champion du monde. Résultat : 4 victoires contre 1.",
+      "discoveries": [
+        {
+          "title": "Réseaux de neurones et apprentissage par renforcement",
+          "description": "AlphaGo combine des réseaux de neurones profonds avec l'apprentissage par renforcement, s'entraînant en jouant des millions de parties contre lui-même.",
+          "highlight": false,
+          "equation": null
+        },
+        {
+          "title": "Le coup 37",
+          "description": "Lors de la deuxième partie, AlphaGo joue un coup que les experts humains jugent d'abord mauvais, avant de comprendre qu'il est génial. Un moment historique où l'IA a surpassé l'intuition humaine.",
+          "highlight": true,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Démonstration de la puissance de l'apprentissage profond",
+        "Accélération de la recherche en IA",
+        "Inspiration pour AlphaFold (prédiction de la structure des protéines)",
+        "Prix Nobel de Chimie 2024 pour Demis Hassabis et John Jumper (AlphaFold)"
+      ],
+      "legacy": "AlphaGo a marqué un tournant : les IA ne se contentent plus de calculer, elles peuvent développer une forme d'intuition stratégique qui dépasse les humains dans des domaines complexes.",
+      "sources": [
+        {
+          "label": "DeepMind — AlphaGo",
+          "url": "https://deepmind.google/research/breakthroughs/alphago/"
+        },
+        {
+          "label": "Nature — Mastering the game of Go with deep neural networks",
+          "url": "https://www.nature.com/articles/nature16961"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quel joueur de Go a été battu par AlphaGo en 2016 ?",
+        "options": [
+          "Lee Sedol",
+          "Ke Jie",
+          "Fan Hui"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quelle technologie AlphaGo utilisait-il ?",
+        "options": [
+          "Apprentissage par renforcement et réseaux de neurones",
+          "Un simple arbre de décision",
+          "Une base de données de toutes les parties connues"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Le Concours Lépine 2026 : quand l'inventivité française rencontre le monde",
+    "slug": "concours-lepine-2026-inventions",
+    "category": "technology",
+    "year": 2026,
+    "period": "2026",
+    "figure": "Alan Mario D'Alfonso Peral (Mr Turbino) & Kao Hsing-hang (StellartMag)",
+    "achievement": "Récompenser des inventions qui répondent aux défis écologiques et quotidiens",
+    "shortDescription": "Le Concours Lépine 2026 a couronné un aspirateur sous-marin de déchets et une pédale magnétique pour vélo inventée par un collégien de 15 ans.",
+    "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "concours-lepine",
+      "ecologie",
+      "invention"
+    ],
+    "isEphemeral": true,
+    "expiresAt": "2027-12-31T00:00:00.000Z",
+    "isGuidedTourStop": false,
+    "order": 7,
+    "content": {
+      "history": "Le Concours Lépine, fondé en 1901, récompense chaque année les meilleures inventions. L'édition 2026, la 125e, a vu concourir 250 inventions. Le premier prix a été décerné à Mr Turbino, un aspirateur sous-marin de déchets et microplastiques fonctionnant sans moteur. Taïwan a également brillé avec 11 médailles d'or, dont celle du jeune Kao Hsing-hang, 15 ans, pour sa pédale magnétique StellartMag.",
+      "discoveries": [
+        {
+          "title": "Mr Turbino — Aspirateur sous-marin écologique",
+          "description": "Un dispositif breveté qui collecte les déchets et microplastiques sous l'eau grâce à un vortex à basse pression, sans perturber la vie marine. Il peut être utilisé près des herbiers et des zones sensibles.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "StellartMag — Pédale magnétique pour vélo",
+          "description": "Inventée par Kao Hsing-hang, 15 ans, après ses propres chutes à vélo. Ce système magnétique attache la chaussure à la pédale, améliorant sécurité et confort.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Près d'une invention sur deux présentées au Concours Lépine est commercialisée",
+        "Le Concours Lépine a révélé le stylo à bille, le fer à repasser à vapeur et la tondeuse à gazon",
+        "Mise en lumière de l'inventivité des jeunes (Kao Hsing-hang, 15 ans)",
+        "Accent mis sur le développement durable et l'accessibilité"
+      ],
+      "legacy": "Le Concours Lépine incarne l'esprit d'invention à la française : des idées simples qui répondent à des besoins réels, portées par des passionnés de tous âges et de tous horizons.",
+      "sources": [
+        {
+          "label": "La Voix du Nord — Concours Lépine 2026",
+          "url": "https://www.lavoixdunord.fr/1701897/article/2026-05-11/aspirateur-sous-marin-de-dechets-skis-electriques-sur-roues-ces-inventions"
+        },
+        {
+          "label": "Rti — Taïwan décroche 11 médailles d'or",
+          "url": "https://www.rti.org.tw/fr/news?pid=207976&uid=3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quel a été le premier prix du Concours Lépine 2026 ?",
+        "options": [
+          "Mr Turbino, un aspirateur sous-marin de déchets",
+          "StellartMag, une pédale magnétique",
+          "Securpost, un capteur de boîte aux lettres"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel âge avait Kao Hsing-hang, inventeur de StellartMag ?",
+        "options": [
+          "12 ans",
+          "15 ans",
+          "18 ans"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "title": "Kilian Jornet : l'homme qui court plus vite que les montagnes",
+    "slug": "kilian-jornet-ultra-trail",
+    "category": "sports",
+    "year": 2022,
+    "period": "2008–2026",
+    "figure": "Kilian Jornet",
+    "achievement": "Repousser les limites de l'endurance humaine en montagne, du Mont-Blanc à l'Everest",
+    "shortDescription": "Kilian Jornet a dominé l'ultra-trail, gravi l'Everest deux fois en cinq jours sans oxygène et enchaîné des sommets à un rythme inhumain. Un exploit sportif et humain.",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "sport",
+      "montagne",
+      "endurance",
+      "record"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 8,
+    "content": {
+      "history": "Kilian Jornet, né en 1987 en Espagne, a grandi à 2 000 mètres d'altitude. À 20 ans, il remporte l'UTMB (Ultra-Trail du Mont-Blanc). En 2017, il réalise l'impensable : atteindre le sommet de l'Everest deux fois en cinq jours, sans oxygène d'appoint. En 2022, il boucle l'UTMB en moins de 20 heures, une première.",
+      "discoveries": [
+        {
+          "title": "Summits of My Life (2012–2017)",
+          "description": "Un projet personnel pour établir des records de vitesse sur les plus grands sommets du monde : Mont-Blanc, Cervin, Everest, Denali. Une approche minimaliste et respectueuse de la montagne.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "UTMB 2022 : sous les 20 heures",
+          "description": "Kilian Jornet devient le premier coureur à boucler l'Ultra-Trail du Mont-Blanc (171 km, 10 000 m de dénivelé) en moins de 20 heures, en 19h49'30\".",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Popularisation du trail running et de l'ultra-endurance",
+        "Sensibilisation à la préservation des sentiers de montagne (via sa fondation)",
+        "Records sur l'Everest, les Alpes, les Pyrénées et les États-Unis",
+        "Modèle d'humilité et de respect de l'environnement dans le sport"
+      ],
+      "legacy": "Kilian Jornet incarne une nouvelle vision du sport : performance extrême, respect de la nature et dépassement de soi sans artifices.",
+      "sources": [
+        {
+          "label": "Finishers — Kilian Jornet",
+          "url": "https://www.finishers.com/athletes/kilian-jornet"
+        },
+        {
+          "label": "Summits of My Life",
+          "url": "https://www.summits of my life.com"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Combien de fois Kilian Jornet a-t-il atteint le sommet de l'Everest en cinq jours en 2017 ?",
+        "options": [
+          "Une fois",
+          "Deux fois",
+          "Trois fois"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "En quelle année a-t-il bouclé l'UTMB en moins de 20 heures ?",
+        "options": [
+          "2018",
+          "2020",
+          "2022"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "title": "Thomas van Tonder : 600 barres suspendues sous un pont de 216 mètres",
+    "slug": "thomas-van-tonder-bridge-bars",
+    "category": "sports",
+    "year": 2026,
+    "period": "2026",
+    "figure": "Thomas van Tonder",
+    "achievement": "Traverser 600 barres suspendues sous le pont Bloukrans en 47 minutes",
+    "shortDescription": "Le champion sud-africain d'obstacles a réalisé un exploit unique : parcourir 280 mètres sous un pont de 216 mètres de haut, suspendu à 600 barres, en 47 minutes.",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "sport",
+      "record",
+      "obstacle",
+      "afrique-du-sud"
+    ],
+    "isEphemeral": true,
+    "expiresAt": "2027-12-31T00:00:00.000Z",
+    "isGuidedTourStop": false,
+    "order": 9,
+    "content": {
+      "history": "Le 27 octobre 2026, Thomas van Tonder, champion du monde d'obstacle course racing, s'est suspendu sous le pont Bloukrans en Afrique du Sud. Son défi : traverser 600 barres suspendues sur un parcours de plus de 280 mètres. Il a terminé en 47 minutes et 37 secondes, repoussant les limites de la force de préhension et de la endurance mentale.",
+      "discoveries": [
+        {
+          "title": "Un parcours de 280 mètres sous le vide",
+          "description": "Les 600 barres étaient installées le long de l'arche du pont. Van Tonder a dû affronter un passage à 45 degrés qui l'obligeait à se tracter en arrière, ainsi qu'une descente où la gravité le balançait entre les barres.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Une préparation de deux ans",
+          "description": "L'athlète poursuivait ce rêve depuis deux ans. Il a décrit l'exploit comme « l'un de mes plus grands rêves et missions ».",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Première mondiale sous le pont Bloukrans",
+        "Démonstration de force mentale et physique extrême",
+        "Inspiration pour les athlètes de sports d'obstacles",
+        "Mise en lumière du potentiel du corps humain"
+      ],
+      "legacy": "Cet exploit rappelle que les limites du corps humain sont souvent repoussées par la détermination et l'entraînement, et que l'aventure peut se trouver partout, même sous un pont.",
+      "sources": [
+        {
+          "label": "Euronews — Thomas van Tonder",
+          "url": "https://tr.euronews.com/video/2026/10/27/guney-afrika-sporcu-216-metrelik-koprunun-altinda-600-tirmanma-barini-asiyor"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Combien de barres Thomas van Tonder a-t-il dû franchir ?",
+        "options": [
+          "300",
+          "600",
+          "900"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Quelle était la hauteur du pont sous lequel il a réalisé l'exploit ?",
+        "options": [
+          "116 mètres",
+          "216 mètres",
+          "316 mètres"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "title": "Le pulsar J1909+0749 : une étoile qui a échappé à sa nébuleuse",
+    "slug": "pulsar-j1909-echappe-nebuleuse",
+    "category": "science",
+    "year": 2026,
+    "period": "2026",
+    "figure": "Rohit Dokara & l'Institut Max Planck",
+    "achievement": "Observer un pulsar qui a quitté la nébuleuse de sa supernova à 1 460 km/s",
+    "shortDescription": "Des astronomes ont identifié un pulsar rapide qui semble avoir quitté sa nébuleuse d'origine, révélant la puissance des explosions stellaires.",
+    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "astronomie",
+      "espace",
+      "observation"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 10,
+    "content": {
+      "history": "Les pulsars sont des étoiles à neutrons qui émettent des faisceaux de rayonnement. En étudiant des relevés radio, les astronomes peuvent reconstituer leur mouvement et retracer leur histoire après l'explosion de l'étoile qui leur a donné naissance.",
+      "discoveries": [
+        {
+          "title": "Une étoile à neutrons en mouvement",
+          "description": "Le pulsar se déplace à une vitesse exceptionnelle. Son mouvement aide les chercheurs à comprendre comment les supernovas peuvent propulser les étoiles à neutrons.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Un indice sur la vie des étoiles",
+          "description": "La comparaison des observations radio permet de relier le pulsar à son environnement et d'étudier les conséquences d'une explosion stellaire.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Amélioration de la compréhension des supernovas",
+        "Nouvelles méthodes d'analyse des relevés astronomiques",
+        "Meilleure connaissance de la dynamique des étoiles à neutrons"
+      ],
+      "legacy": "Les pulsars sont de véritables laboratoires naturels : leur observation permet de tester les lois de la physique dans des conditions extrêmes.",
+      "sources": [
+        {
+          "label": "NASA — Neutron Stars",
+          "url": "https://science.nasa.gov/universe/stars/neutron-stars/"
+        },
+        {
+          "label": "Max Planck Society — Astronomy",
+          "url": "https://www.mpg.de/en"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qu'est-ce qu'un pulsar ?",
+        "options": [
+          "Une étoile à neutrons qui émet des faisceaux de rayonnement",
+          "Une planète géante",
+          "Une comète"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel phénomène peut donner naissance à une étoile à neutrons ?",
+        "options": [
+          "Une supernova",
+          "Une éclipse solaire",
+          "Une collision de galaxies"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Les ondes gravitationnelles : écouter les vibrations de l'univers",
+    "slug": "ondes-gravitationnelles-ligo",
+    "category": "science",
+    "year": 2015,
+    "period": "1916–2015",
+    "figure": "Les collaborations LIGO et Virgo",
+    "achievement": "Détecter directement des ondes gravitationnelles, un siècle après leur prédiction",
+    "shortDescription": "En 2015, LIGO observe pour la première fois les minuscules ondulations de l'espace-temps produites par la fusion de deux trous noirs.",
+    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "astronomie",
+      "physique",
+      "innovation"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 11,
+    "content": {
+      "history": "En 1916, Albert Einstein prédit l'existence des ondes gravitationnelles dans le cadre de la relativité générale. Le 14 septembre 2015, les détecteurs LIGO enregistrent le signal d'une fusion de deux trous noirs, annoncé en février 2016.",
+      "discoveries": [
+        {
+          "title": "Une nouvelle manière d'observer le cosmos",
+          "description": "Les ondes gravitationnelles sont des déformations de l'espace-temps provoquées par des événements cosmiques extrêmement énergétiques.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Une mesure d'une précision extrême",
+          "description": "Deux détecteurs séparés géographiquement mesurent des variations infimes, ce qui permet de distinguer un signal astrophysique du bruit.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Confirmation majeure de la relativité générale",
+        "Ouverture d'une nouvelle branche de l'astronomie",
+        "Étude des trous noirs et des étoiles à neutrons"
+      ],
+      "legacy": "Après avoir observé l'univers principalement avec la lumière, l'humanité dispose désormais d'un autre sens : la détection des vibrations de l'espace-temps.",
+      "sources": [
+        {
+          "label": "LIGO — The Detection",
+          "url": "https://www.ligo.caltech.edu/page/press-release-gw150914"
+        },
+        {
+          "label": "Prix Nobel de Physique 2017",
+          "url": "https://www.nobelprize.org/prizes/physics/2017/summary/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "En quelle année le premier signal d'ondes gravitationnelles a-t-il été détecté ?",
+        "options": [
+          "2005",
+          "2015",
+          "2025"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Quel phénomène a produit le premier signal détecté ?",
+        "options": [
+          "La fusion de deux trous noirs",
+          "Une éruption solaire",
+          "La naissance de la Terre"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "La première image d'un trou noir",
+    "slug": "premiere-image-trou-noir-m87",
+    "category": "science",
+    "year": 2019,
+    "period": "2019",
+    "figure": "Event Horizon Telescope Collaboration",
+    "achievement": "Obtenir l'image de l'ombre d'un trou noir au centre de la galaxie M87",
+    "shortDescription": "En avril 2019, une collaboration internationale dévoile la première image de l'environnement immédiat d'un trou noir, situé dans la galaxie M87.",
+    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "astronomie",
+      "espace",
+      "collaboration"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 12,
+    "content": {
+      "history": "Des radiotélescopes répartis sur plusieurs continents ont été synchronisés pour former un télescope virtuel de la taille de la Terre. Cette coopération a permis de reconstruire l'image de l'ombre du trou noir supermassif de M87.",
+      "discoveries": [
+        {
+          "title": "Un télescope de la taille de la Terre",
+          "description": "L'Event Horizon Telescope combine les observations de nombreux observatoires grâce à une technique appelée interférométrie à très longue base.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "L'ombre du trou noir",
+          "description": "L'image montre une région sombre entourée d'un anneau lumineux de gaz chaud, déformé par l'intense gravité du trou noir.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Validation de modèles fondamentaux de l'astrophysique",
+        "Progrès en imagerie et en traitement de données",
+        "Démonstration de la puissance de la coopération scientifique mondiale"
+      ],
+      "legacy": "Cette image est devenue un symbole de ce que l'humanité peut accomplir lorsque des équipes et des instruments du monde entier travaillent ensemble.",
+      "sources": [
+        {
+          "label": "Event Horizon Telescope — First Image",
+          "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+        },
+        {
+          "label": "ESO — First Image of a Black Hole",
+          "url": "https://www.eso.org/public/news/eso1907/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quelle galaxie abrite le trou noir de la première image publiée en 2019 ?",
+        "options": [
+          "M87",
+          "Andromède",
+          "La Voie lactée"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Comment les observatoires ont-ils travaillé ensemble ?",
+        "options": [
+          "En formant un télescope virtuel mondial",
+          "En envoyant un satellite unique",
+          "En utilisant un microscope"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "James Webb : un nouvel œil sur l'univers",
+    "slug": "telescope-spatial-james-webb",
+    "category": "science",
+    "year": 2022,
+    "period": "1996–2022",
+    "figure": "NASA, ESA & Agence spatiale canadienne",
+    "achievement": "Déployer un télescope spatial infrarouge pour observer les premières galaxies",
+    "shortDescription": "Lancé en décembre 2021, le télescope James Webb livre ses premières images scientifiques en 2022 et révèle l'univers dans une lumière nouvelle.",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "espace",
+      "astronomie",
+      "exploration"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 13,
+    "content": {
+      "history": "Conçu grâce à une coopération internationale de plusieurs décennies, le télescope spatial James Webb a été lancé le 25 décembre 2021. Après son déploiement et sa mise en service, ses premières images en couleur sont présentées en juillet 2022.",
+      "discoveries": [
+        {
+          "title": "Observer en infrarouge",
+          "description": "Le télescope détecte la lumière infrarouge, utile pour étudier des galaxies lointaines, des étoiles en formation et des atmosphères d'exoplanètes.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Un miroir segmenté",
+          "description": "Son miroir principal de 6,5 mètres est composé de 18 segments qui se déploient dans l'espace.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Étude des premières galaxies",
+        "Observation de la naissance des étoiles et des systèmes planétaires",
+        "Analyse de l'atmosphère de certaines exoplanètes"
+      ],
+      "legacy": "James Webb prolonge la curiosité humaine en repoussant les frontières de ce que nos instruments peuvent observer.",
+      "sources": [
+        {
+          "label": "NASA — James Webb Space Telescope",
+          "url": "https://science.nasa.gov/mission/webb/"
+        },
+        {
+          "label": "ESA — Webb",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Dans quelle partie du spectre James Webb observe-t-il principalement ?",
+        "options": [
+          "Infrarouge",
+          "Rayons X uniquement",
+          "Ondes sonores"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quand ses premières images scientifiques ont-elles été dévoilées ?",
+        "options": [
+          "2012",
+          "2019",
+          "2022"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "title": "Falcon 9 : le retour des fusées réutilisables",
+    "slug": "falcon-9-fusees-reutilisables",
+    "category": "technology",
+    "year": 2015,
+    "period": "2015–2020",
+    "figure": "SpaceX",
+    "achievement": "Faire atterrir le premier étage d'une fusée orbitale après son lancement",
+    "shortDescription": "En décembre 2015, le premier étage d'une Falcon 9 revient se poser verticalement, ouvrant une nouvelle étape dans la réutilisation des lanceurs.",
+    "image": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "espace",
+      "ingenierie",
+      "reutilisation"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 14,
+    "content": {
+      "history": "Les lanceurs traditionnels étaient généralement perdus après leur mission. SpaceX développe un système de retour contrôlé du premier étage. Le 21 décembre 2015, un étage de Falcon 9 réussit un atterrissage vertical après avoir placé une charge utile en orbite.",
+      "discoveries": [
+        {
+          "title": "Un atterrissage propulsé",
+          "description": "Après la séparation, le premier étage rallume ses moteurs et effectue des manœuvres pour revenir sur une zone d'atterrissage.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Réutiliser pour réduire les coûts",
+          "description": "La récupération et la remise en état des étages permettent de les faire voler à nouveau, selon les missions et les besoins de maintenance.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Réduction potentielle du coût des lancements",
+        "Augmentation de la cadence des missions spatiales",
+        "Accélération du développement de systèmes spatiaux réutilisables"
+      ],
+      "legacy": "La réutilisation des lanceurs a changé la manière de concevoir l'accès à l'espace et a inspiré de nouveaux projets d'ingénierie.",
+      "sources": [
+        {
+          "label": "SpaceX — Falcon 9",
+          "url": "https://www.spacex.com/vehicles/falcon-9/"
+        },
+        {
+          "label": "NASA — Commercial Crew and Launch Services",
+          "url": "https://www.nasa.gov/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quel élément de Falcon 9 est récupéré après le lancement ?",
+        "options": [
+          "Le premier étage",
+          "Le satellite du client",
+          "Le moteur de la Station spatiale"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel type d'atterrissage a marqué la démonstration de 2015 ?",
+        "options": [
+          "Vertical et propulsé",
+          "Sur une piste d'aéroport",
+          "En parachute dans l'océan uniquement"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Ingenuity : le premier vol motorisé sur Mars",
+    "slug": "ingenuity-premier-vol-mars",
+    "category": "technology",
+    "year": 2021,
+    "period": "2021",
+    "figure": "NASA & Jet Propulsion Laboratory",
+    "achievement": "Faire voler un petit hélicoptère sur une autre planète",
+    "shortDescription": "En avril 2021, Ingenuity réalise le premier vol motorisé et contrôlé sur une autre planète, démontrant une nouvelle façon d'explorer Mars.",
+    "image": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "mars",
+      "robotique",
+      "exploration"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 15,
+    "content": {
+      "history": "Transporté par le rover Perseverance, Ingenuity arrive sur Mars en février 2021. Le 19 avril, il effectue un court vol dans l'atmosphère très ténue de la planète, dépassant les attentes initiales de cette démonstration technologique.",
+      "discoveries": [
+        {
+          "title": "Voler dans une atmosphère très fine",
+          "description": "L'atmosphère martienne est beaucoup moins dense que celle de la Terre. Les pales d'Ingenuity doivent donc tourner très rapidement pour produire suffisamment de portance.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Un éclaireur aérien",
+          "description": "Le succès du démonstrateur ouvre la voie à l'étude de futurs appareils volants pour repérer des itinéraires et des zones d'intérêt.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Démonstration d'une nouvelle technologie d'exploration",
+        "Collecte d'images aériennes du terrain martien",
+        "Inspiration pour de futures missions robotisées"
+      ],
+      "legacy": "Ingenuity a montré qu'une idée considérée comme risquée pouvait devenir un outil concret pour explorer un autre monde.",
+      "sources": [
+        {
+          "label": "NASA — Mars Helicopter Ingenuity",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Sur quelle planète Ingenuity a-t-il volé ?",
+        "options": [
+          "Mars",
+          "Vénus",
+          "Jupiter"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel était son exploit historique ?",
+        "options": [
+          "Premier vol motorisé contrôlé sur une autre planète",
+          "Premier rover à se poser sur Mars",
+          "Premier satellite autour de Saturne"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "L'ignition par fusion : un pas vers une énergie nouvelle",
+    "slug": "ignition-fusion-nucleaire",
+    "category": "science",
+    "year": 2022,
+    "period": "2022–2023",
+    "figure": "National Ignition Facility (Lawrence Livermore National Laboratory)",
+    "achievement": "Atteindre l'ignition scientifique lors d'une expérience de fusion par laser",
+    "shortDescription": "En décembre 2022, une expérience du National Ignition Facility produit plus d'énergie de fusion que l'énergie laser reçue par la cible, une étape scientifique majeure.",
+    "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "energie",
+      "fusion",
+      "recherche"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 16,
+    "content": {
+      "history": "Des décennies de recherche sur la fusion par confinement inertiel aboutissent à une expérience historique au Lawrence Livermore National Laboratory. Des lasers compriment une minuscule capsule de combustible afin de déclencher une réaction de fusion.",
+      "discoveries": [
+        {
+          "title": "Un bilan énergétique scientifique inédit",
+          "description": "L'expérience du 5 décembre 2022 a franchi le seuil d'ignition : l'énergie libérée par la fusion a dépassé l'énergie laser délivrée à la cible. Cela ne signifie pas que l'installation entière produit plus d'énergie qu'elle n'en consomme.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Une étape, pas encore une centrale",
+          "description": "La maîtrise de la fusion pour produire de l'électricité à grande échelle exige encore des progrès techniques, économiques et industriels.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Avancée majeure de la recherche sur la fusion",
+        "Nouvelles connaissances sur les plasmas et les matériaux",
+        "Poursuite des recherches sur une énergie bas-carbone potentielle"
+      ],
+      "legacy": "Cette expérience rappelle la différence entre une percée scientifique et une technologie prête à alimenter des villes : chaque étape compte.",
+      "sources": [
+        {
+          "label": "LLNL — Fusion Ignition",
+          "url": "https://www.llnl.gov/news/national-ignition-facility-achieves-fusion-ignition"
+        },
+        {
+          "label": "U.S. Department of Energy — Fusion Energy",
+          "url": "https://www.energy.gov/science/fes/fusion-energy-sciences"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quel laboratoire a réalisé l'expérience historique de décembre 2022 ?",
+        "options": [
+          "National Ignition Facility",
+          "CERN",
+          "Observatoire de Paris"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "L'expérience signifie-t-elle qu'une centrale commerciale est déjà disponible ?",
+        "options": [
+          "Non, de nombreux défis restent à résoudre",
+          "Oui, toutes les villes sont alimentées",
+          "Oui, depuis 2010"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "AlphaFold : prédire la forme des protéines",
+    "slug": "alphafold-structure-proteines",
+    "category": "medicine",
+    "year": 2020,
+    "period": "2018–2024",
+    "figure": "DeepMind & équipes de recherche internationales",
+    "achievement": "Accélérer la prédiction de la structure tridimensionnelle des protéines",
+    "shortDescription": "AlphaFold transforme la recherche en biologie en fournissant des prédictions de structures protéiques à grande échelle, utiles aux scientifiques du monde entier.",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "ia",
+      "biologie",
+      "recherche-medicale"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 17,
+    "content": {
+      "history": "Comprendre la forme d'une protéine aide à comprendre sa fonction. Le problème du repliement des protéines a longtemps été difficile à résoudre. AlphaFold2, présenté en 2020, a marqué une avancée majeure et sa base de données a rendu de nombreuses prédictions accessibles aux chercheurs.",
+      "discoveries": [
+        {
+          "title": "L'intelligence artificielle au service de la biologie",
+          "description": "AlphaFold utilise des méthodes d'apprentissage profond pour prédire la structure 3D de protéines à partir de leur séquence d'acides aminés.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Une ressource ouverte aux chercheurs",
+          "description": "La base de données AlphaFold met à disposition des centaines de milliers puis des centaines de millions de prédictions, facilitant de nombreux travaux scientifiques.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Accélération de la recherche biomédicale",
+        "Aide à l'étude de maladies et de fonctions cellulaires",
+        "Soutien à la conception de molécules et à la biotechnologie"
+      ],
+      "legacy": "AlphaFold illustre la rencontre entre intelligence artificielle et sciences du vivant, avec un impact qui dépasse largement l'informatique.",
+      "sources": [
+        {
+          "label": "DeepMind — AlphaFold",
+          "url": "https://deepmind.google/technologies/alphafold/"
+        },
+        {
+          "label": "EMBL-EBI — AlphaFold Protein Structure Database",
+          "url": "https://alphafold.ebi.ac.uk/"
+        },
+        {
+          "label": "Prix Nobel de Chimie 2024",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Que cherche principalement à prédire AlphaFold ?",
+        "options": [
+          "La structure 3D des protéines",
+          "La météo",
+          "Les trajectoires des planètes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel domaine bénéficie directement de cette avancée ?",
+        "options": [
+          "Biologie et recherche biomédicale",
+          "Architecture uniquement",
+          "Géologie pétrolière uniquement"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Les villes solaires : produire l'énergie au plus près des habitants",
+    "slug": "villes-solaires-transition-energetique",
+    "category": "technology",
+    "year": 2024,
+    "period": "2006–2026",
+    "figure": "Collectifs citoyens, ingénieurs et collectivités",
+    "achievement": "Développer la production d'électricité solaire distribuée",
+    "shortDescription": "Des panneaux photovoltaïques sur les toits, parkings et bâtiments publics contribuent à rapprocher la production d'énergie des lieux de consommation.",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "energie-solaire",
+      "transition-energetique",
+      "ville"
+    ],
+    "isEphemeral": false,
+    "isGuidedTourStop": true,
+    "order": 18,
+    "content": {
+      "history": "Depuis les années 2000, la baisse progressive des coûts du photovoltaïque a favorisé son déploiement dans de nombreux pays. Les collectivités, entreprises et citoyens installent des panneaux sur les bâtiments et développent des projets d'autoconsommation et de partage local de l'électricité.",
+      "discoveries": [
+        {
+          "title": "Transformer les surfaces déjà construites",
+          "description": "Les toitures et les ombrières de parking peuvent accueillir des panneaux sans mobiliser de nouveaux espaces naturels.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Associer production et stockage",
+          "description": "Les batteries et les réseaux intelligents aident à mieux utiliser l'électricité solaire, dont la production varie selon l'ensoleillement.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Réduction des émissions liées à la production électrique",
+        "Diversification des sources d'énergie",
+        "Participation des citoyens à la transition énergétique"
+      ],
+      "legacy": "Les projets solaires locaux montrent que la transition énergétique se construit aussi à l'échelle des quartiers et des communautés.",
+      "sources": [
+        {
+          "label": "International Energy Agency — Solar PV",
+          "url": "https://www.iea.org/energy-system/renewables/solar-pv"
+        },
+        {
+          "label": "IRENA — Renewable Power Generation Costs",
+          "url": "https://www.irena.org/Publications"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Où installe-t-on souvent des panneaux solaires en ville ?",
+        "options": [
+          "Sur les toitures et les ombrières de parking",
+          "Sous les routes uniquement",
+          "Dans les tunnels de métro uniquement"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel équipement peut aider à stocker l'électricité solaire ?",
+        "options": [
+          "Une batterie",
+          "Un télescope",
+          "Un moteur à vapeur"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "La fusion maîtrisée de 2035 : l'énergie des étoiles à portée des villes",
+    "slug": "vision-fusion-maitrisee-2035",
+    "category": "science",
+    "year": 2035,
+    "period": "Vision prospective — 2035",
+    "figure": "Ingénieurs, scientifiques et coopération internationale",
+    "achievement": "Imaginer des réacteurs de fusion capables d'injecter de l'électricité bas-carbone dans les réseaux",
+    "shortDescription": "Dans cette salle prospective, le musée imagine qu'en 2035 des démonstrateurs de fusion réussissent à fournir régulièrement de l'électricité au réseau, après de longues années de recherche.",
+    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "futur",
+      "energie",
+      "prospective"
+    ],
+    "isEphemeral": true,
+    "isGuidedTourStop": false,
+    "order": 19,
+    "content": {
+      "history": "Cette salle est une fiction prospective inspirée des recherches actuelles sur la fusion. Dans le scénario imaginé pour 2035, plusieurs démonstrateurs expérimentaux ont franchi des étapes d'ingénierie : fonctionnement prolongé, gestion de la chaleur, maintenance robotisée et intégration au réseau électrique.",
+      "discoveries": [
+        {
+          "title": "Des plasmas stabilisés plus longtemps",
+          "description": "Le scénario imagine des progrès dans le contrôle des plasmas et dans les matériaux capables de résister à des conditions extrêmes.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Des centrales pilotes connectées",
+          "description": "Des installations pilotes fournissent une contribution limitée au réseau, tout en continuant à être optimisées. Il s'agit d'une projection, pas d'un fait historique.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Nouvelle piste pour une production électrique bas-carbone",
+        "Coopération internationale en physique et ingénierie",
+        "Développement de matériaux et de systèmes de contrôle avancés"
+      ],
+      "legacy": "Cette vision rappelle que les grandes réussites de demain commencent par des recherches patientes, des essais et une coopération durable.",
+      "sources": [
+        {
+          "label": "ITER — Fusion Energy",
+          "url": "https://www.iter.org/"
+        },
+        {
+          "label": "U.S. Department of Energy — Fusion Energy Sciences",
+          "url": "https://www.energy.gov/science/fes/fusion-energy-sciences"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Cette salle décrit-elle un événement déjà confirmé ?",
+        "options": [
+          "Non, c'est un scénario prospectif",
+          "Oui, une centrale commerciale existe déjà partout",
+          "Oui, c'est une découverte de 2015"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quelle technologie est au centre de cette vision ?",
+        "options": [
+          "La fusion nucléaire",
+          "La fission du charbon",
+          "La propulsion à voile"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "title": "Les récifs restaurés de 2046 : un océan qui retrouve ses couleurs",
+    "slug": "vision-recifs-restaures-2046",
+    "category": "science",
+    "year": 2046,
+    "period": "Vision prospective — 2046",
+    "figure": "Scientifiques marins, communautés côtières et citoyens",
+    "achievement": "Restaurer des écosystèmes coralliens grâce à la science et à l'action collective",
+    "shortDescription": "Cette exposition imagine qu'en 2046 des programmes de restauration, de protection et de suivi écologique ont aidé certains récifs à se rétablir et à mieux résister aux pressions humaines.",
+    "image": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1600&q=80",
+    "tags": [
+      "futur",
+      "ocean",
+      "biodiversite",
+      "climat"
+    ],
+    "isEphemeral": true,
+    "isGuidedTourStop": false,
+    "order": 20,
+    "content": {
+      "history": "Cette salle est une projection fictive située en 2046, conformément au voyage dans le futur proposé par le sujet. Elle imagine des communautés côtières travaillant avec des biologistes, des ingénieurs et des associations pour protéger les récifs, réduire les pollutions et restaurer les zones dégradées.",
+      "discoveries": [
+        {
+          "title": "Des nurseries de coraux",
+          "description": "Dans ce futur imaginé, des nurseries marines élèvent des fragments de coraux résistants avant leur transplantation dans des zones adaptées.",
+          "highlight": true,
+          "equation": null
+        },
+        {
+          "title": "Une surveillance écologique continue",
+          "description": "Des capteurs, des drones sous-marins et des observations citoyennes suivent la température, la qualité de l'eau et la biodiversité.",
+          "highlight": false,
+          "equation": null
+        }
+      ],
+      "impact": [
+        "Protection de la biodiversité marine",
+        "Soutien aux communautés vivant de la pêche et du tourisme durable",
+        "Sensibilisation à la restauration des écosystèmes"
+      ],
+      "legacy": "Le futur des océans dépend de choix collectifs : réduire les pressions sur le climat et la pollution, protéger les habitats et soutenir les communautés locales.",
+      "sources": [
+        {
+          "label": "UNEP — Coral Reefs",
+          "url": "https://www.unep.org/explore-topics/oceans-seas/what-we-do/protecting-coral-reefs"
+        },
+        {
+          "label": "NOAA — Coral Reef Conservation Program",
+          "url": "https://coralreef.noaa.gov/"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Cette salle sur 2046 est-elle historique ou prospective ?",
+        "options": [
+          "Prospective et imaginaire",
+          "Un événement déjà vérifié",
+          "Un fait du XIXe siècle"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Quel écosystème est au centre de cette exposition ?",
+        "options": [
+          "Les récifs coralliens",
+          "Les glaciers alpins",
+          "Les forêts boréales"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

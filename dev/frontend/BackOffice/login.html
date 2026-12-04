@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUMANITY 360 | Admin Login</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./assets/css/login.css">
+</head>
+
+<body>
+
+    <div class="login-layout">
+
+        <!-- ================= LEFT PANEL (branding) ================= -->
+        <aside class="login-side">
+            <!-- The background image is set in the CSS, but you can also set it inline here if you prefer -->
+            <div class="login-side-content">
+
+                <a href="../User/pages/index.html" class="brand">
+                    <span class="brand-mark">360</span>
+                    <span>HUMANITY<span> 360</span></span>
+                </a>
+
+                <div class="login-side-text">
+                    <p class="eyebrow">ADMINISTRATION</p>
+                    <h1>Espace <span>Curateur.</span></h1>
+                    <p class="login-side-desc">
+                        Gérez les visiteurs du musée, modérez les messages de contact 
+                        et veillez au bon fonctionnement de la plateforme HUMANITY 360.
+                    </p>
+                </div>
+
+                <div class="login-side-note">
+                    <span class="note-dot"></span>
+                    <span>Restricted access — admin only</span>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- ================= RIGHT PANEL (form) ================= -->
+        <main class="login-main">
+            <div class="login-card">
+
+                <div class="login-header">
+                    <p class="eyebrow">SIGN IN</p>
+                    <h2>Welcome back</h2>
+                    <p class="login-sub">Enter your administrator credentials.</p>
+                </div>
+
+                <form class="login-form" id="loginForm" autocomplete="off">
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="admin@humanity360.com" 
+                            required 
+                            autofocus
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="password-wrap">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="••••••••" 
+                                required
+                            >
+                            <button 
+                                type="button" 
+                                class="toggle-password" 
+                                id="togglePassword" 
+                                aria-label="Toggle password visibility"
+                            >
+                                ◉
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="login-error" id="loginError" style="display: none;"></div>
+
+                    <button type="submit" class="btn-login" id="loginBtn">
+                        <span class="btn-label">Sign in</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </form>
+
+                <div class="login-footer">
+                    <a href="../User/pages/auth.html" class="login-link-back">
+                        ← Back to user login
+                    </a>
+                </div>
+
+            </div>
+        </main>
+
+    </div>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/login.js"></script>
+</body>
+</html>

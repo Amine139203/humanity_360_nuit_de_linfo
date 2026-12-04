@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HUMANITY 360 — Musée numérique interactif des réussites de l’Humanité. Explorez la science, la technologie, le sport, la médecine, l’art et les héros humains.">
+    <meta name="theme-color" content="#4B5745">
+    <title>HUMANITY 360 | Musée des réussites de l’Humanité</title>
+     <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/nav-auth.js" defer></script>
+
+
+    <!-- Image À propos en entier, logo du hero, actualités sans carrousel -->
+   <!-- Image À propos en entier, logo du hero, actualités sans carrousel -->
+    <style>
+        .about .about-grid {
+            grid-template-columns: 1.15fr .85fr;
+            gap: clamp(40px, 6vw, 80px);
+        }
+
+        .about .image-frame {
+            height: auto;
+        }
+
+        .about .image-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Section QR code */
+        .qr-section {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(70px, 9vw, 120px) 0;
+            color: #f5efe0;
+            background:
+                radial-gradient(circle at 85% 20%, rgba(212, 180, 119, .22), transparent 50%),
+                radial-gradient(circle at 10% 90%, rgba(255, 255, 255, .06), transparent 45%),
+                linear-gradient(135deg, #4B5745 0%, #2c3628 100%);
+        }
+
+        .qr-section::before {
+            content: "360";
+            position: absolute;
+            left: -2%;
+            bottom: -14%;
+            font-family: "Playfair Display", serif;
+            font-weight: 700;
+            font-size: clamp(220px, 34vw, 480px);
+            line-height: 1;
+            color: rgba(212, 180, 119, .06);
+            pointer-events: none;
+        }
+
+        .qr-section .qr-wrap {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            align-items: center;
+            gap: clamp(40px, 7vw, 90px);
+        }
+
+        .qr-section .qr-label {
+            margin: 0 0 14px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .24em;
+            color: #d4b477;
+        }
+
+        .qr-section h2 {
+            margin: 0 0 18px;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(32px, 4.4vw, 54px);
+            line-height: 1.1;
+            color: #fff;
+        }
+
+        .qr-section h2 span { color: #d4b477; font-style: italic; }
+
+        .qr-section .qr-sub {
+            max-width: 520px;
+            margin: 0 0 30px;
+            font-size: 17px;
+            line-height: 1.65;
+            color: rgba(245, 239, 224, .8);
+        }
+
+        .qr-section .qr-steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .qr-section .qr-steps li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 18px 10px 10px;
+            font-size: 14px;
+            font-weight: 600;
+            background: rgba(255, 255, 255, .07);
+            border: 1px solid rgba(212, 180, 119, .35);
+            border-radius: 999px;
+            backdrop-filter: blur(6px);
+        }
+
+        .qr-section .qr-steps b {
+            display: grid;
+            place-items: center;
+            width: 28px;
+            height: 28px;
+            font-size: 13px;
+            color: #2c3628;
+            background: #d4b477;
+            border-radius: 50%;
+        }
+
+        .qr-section .qr-visual {
+            position: relative;
+            justify-self: center;
+            display: grid;
+            place-items: center;
+        }
+
+        /* anneaux pulsés derrière le QR */
+        .qr-section .qr-visual::before,
+        .qr-section .qr-visual::after {
+            content: "";
+            position: absolute;
+            inset: -22px;
+            border: 1px solid rgba(212, 180, 119, .45);
+            border-radius: 40px;
+            animation: qrPulse 3.2s ease-out infinite;
+        }
+        .qr-section .qr-visual::after { animation-delay: 1.6s; }
+
+        @keyframes qrPulse {
+            0% { transform: scale(.94); opacity: .9; }
+            100% { transform: scale(1.18); opacity: 0; }
+        }
+
+        .qr-section .qr-frame {
+            position: relative;
+            padding: 20px;
+            background: #fff;
+            border-radius: 26px;
+            box-shadow: 0 0 0 8px rgba(212, 180, 119, .16), 0 30px 70px rgba(0, 0, 0, .45);
+            overflow: hidden;
+            transition: transform .35s ease;
+        }
+
+        .qr-section .qr-frame:hover { transform: scale(1.04) rotate(-1deg); }
+
+        .qr-section .qr-frame img {
+            display: block;
+            width: clamp(180px, 22vw, 240px);
+            height: auto;
+            aspect-ratio: 1;
+            object-fit: contain;
+        }
+
+        .qr-section .qr-caption {
+            margin: 22px 0 0;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .22em;
+            text-align: center;
+            color: #d4b477;
+        }
+
+        /* coins scanner */
+        .qr-section .qr-corner {
+            position: absolute;
+            width: 26px;
+            height: 26px;
+            border: 4px solid #d4b477;
+        }
+        .qr-section .qr-corner.tl { top: 8px; left: 8px; border-right: 0; border-bottom: 0; border-top-left-radius: 12px; }
+        .qr-section .qr-corner.tr { top: 8px; right: 8px; border-left: 0; border-bottom: 0; border-top-right-radius: 12px; }
+        .qr-section .qr-corner.bl { bottom: 8px; left: 8px; border-right: 0; border-top: 0; border-bottom-left-radius: 12px; }
+        .qr-section .qr-corner.br { bottom: 8px; right: 8px; border-left: 0; border-top: 0; border-bottom-right-radius: 12px; }
+
+        /* ligne de scan */
+        .qr-section .qr-scan {
+            position: absolute;
+            left: 12px;
+            right: 12px;
+            top: 10%;
+            height: 4px;
+            border-radius: 4px;
+            background: linear-gradient(90deg, transparent, #d4b477, transparent);
+            box-shadow: 0 0 18px 4px rgba(212, 180, 119, .75);
+            animation: qrScan 2.8s ease-in-out infinite;
+        }
+
+        @keyframes qrScan {
+            0%, 100% { top: 10%; opacity: 0; }
+            15%, 85% { opacity: 1; }
+            50% { top: 88%; }
+        }
+
+        @media (max-width: 850px) {
+            .qr-section .qr-wrap { grid-template-columns: 1fr; text-align: center; }
+            .qr-section .qr-sub { margin-left: auto; margin-right: auto; }
+            .qr-section .qr-steps { justify-content: center; }
+            .qr-section .qr-visual { order: -1; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .qr-section .qr-scan { animation: none; opacity: 0; }
+            .qr-section .qr-visual::before,
+            .qr-section .qr-visual::after { animation: none; opacity: 0; }
+            .qr-section .qr-frame { transition: none; }
+        }
+
+        /* Hero : logo PNG à droite */
+        .hero .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+        }
+
+        .hero .hero-logo {
+            flex: 0 0 auto;
+            width: clamp(240px, 27vw, 420px);
+            height: auto;
+            border-radius: 50%;
+            border: 2px solid rgba(212, 180, 119, .6);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, .35);
+        }
+
+        @media (max-width: 600px) {
+            .news .news-slider {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+                overflow: visible;
+            }
+
+            .news .news-card { min-width: 0; }
+        }
+
+        @media (max-width: 850px) {
+            .about .about-grid { grid-template-columns: 1fr; gap: 48px; }
+            .hero .hero-logo { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="HUMANITY 360 - Accueil">
+            <span class="brand-mark">360</span>
+            <span>HUMANITY<span> 360</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Accueil</a>
+            <a href="index.html#museum">A propos</a>
+            <a href="index.html#rooms">Les salles</a>
+            <a href="index.html#news">Actualités</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="museum.html">Musée Virtuel</a>
+        </nav>
+
+        <div class="nav-actions" id="navActions"></div>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+    <main>
+        <!-- ================= HERO ================= -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <div class="hero-text reveal">
+            <p class="eyebrow">NUIT DE L’INFO 2026 · MUSÉE NUMÉRIQUE</p>
+            <h1>
+                Explorez les réussites
+                <em>de l’Humanité.</em>
+            </h1>
+            <p class="hero-description">
+                Un musée numérique interactif qui célèbre les plus grandes réalisations
+                humaines. Six salles, une infinité de découvertes — de la théorie de la
+                relativité aux exploits olympiques.
+            </p>
+            <div class="hero-actions">
+                <a href="#rooms" class="btn btn-primary">Explorer le musée <span>→</span></a>
+                <a href="#museum" class="btn btn-light">Découvrir la vision</a>
+            </div>
+            <div class="hero-note">
+                <span class="note-dot"></span>
+                Six salles. Un patrimoine. Une expérience à 360°.
+            </div>
+        </div>
+        <img class="hero-logo" src="../assets/humanity_360_images/brandak-logo-icon.png" alt="Logo HUMANITY 360" width="420" height="420">
+    </div>
+    <div class="scroll-indicator">
+        <span>DÉFILER POUR EXPLORER</span>
+        <i></i>
+    </div>
+</section>
+        <!-- ================= ABOUT / LE MUSÉE ================= -->
+        <section class="about section" id="museum">
+            <div class="container about-grid">
+                <div class="about-image reveal">
+                    <div class="image-frame">
+                        <img src="../assets/humanity_360_images/celebrons_hier_inspirons_demain.png"
+     alt="Des personnes réunies devant le globe terrestre : Célébrons hier, inspirons demain">
+                    </div>
+                    <div class="floating-card">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>HUMANITY 360</strong>
+                            <small>Le musée des réussites humaines</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text reveal">
+                    <p class="section-label">LE MUSÉE</p>
+                    <h2>
+                        Un regard à 360°
+                        <br>
+                        <span>sur les réussites humaines.</span>
+                    </h2>
+                    <p>
+                        Le musée traditionnel se transforme en une expérience numérique où chaque
+                        visiteur explore les grandes réalisations de l’humanité à travers les époques
+                        et les disciplines.
+                    </p>
+                    <p>
+                        Sciences, technologies, sports, médecine, art et figures héroïques : six salles
+                        vous invitent à découvrir les découvertes, les idées et les avancées qui ont
+                        marqué notre histoire — et à imaginer celles de demain.
+                    </p>
+                    <a href="#rooms" class="text-link">Visiter les six salles <span>→</span></a>
+                </div>
+            </div>
+        </section>
+           <!-- ================= QR CODE ================= -->
+        <section class="qr-section" id="scan">
+            <div class="container qr-wrap">
+                <div class="qr-copy reveal">
+                    <p class="qr-label">ACCÈS MOBILE</p>
+                    <h2>
+                        Le musée dans <br>
+                        <span>votre poche.</span>
+                    </h2>
+                    <p class="qr-sub">
+                        Scannez le code avec votre téléphone et entrez dans HUMANITY 360,
+                        où que vous soyez. Six salles, des centaines de découvertes, à portée de main.
+                    </p>
+                    <ul class="qr-steps">
+                        <li><b>1</b> Scannez</li>
+                        <li><b>2</b> Entrez</li>
+                        <li><b>3</b> Explorez</li>
+                    </ul>
+                </div>
+
+                <div class="qr-visual reveal">
+                    <div class="qr-frame">
+                        <span class="qr-corner tl"></span>
+                        <span class="qr-corner tr"></span>
+                        <span class="qr-corner bl"></span>
+                        <span class="qr-corner br"></span>
+                        <img src="../assets/humanity_360_images/brandak-qr-humanity.png"
+                             alt="QR code HUMANITY 360" width="240" height="240" loading="lazy">
+                        <i class="qr-scan"></i>
+                    </div>
+                    <p class="qr-caption">SCAN · VISIT · EXPLORE</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ROOMS ================= -->
+        <section class="rooms section" id="rooms">
+            <div class="container">
+                <div class="section-heading centered reveal">
+                    <p class="section-label">LES Catégories DU MUSÉE</p>
+                    <h2>
+                        Six catégories,
+                        <br>
+                        <span>six fenêtres sur l’Humanité.</span>
+                    </h2>
+                    <p>Chaque catégorie contient des expositions avec images, dates, descriptions et sources historiques.</p>
+                </div>
+
+                <div class="room-grid"> 
+                    <article class="room-card reveal">
+                        <div class="room-icon">🔬</div>
+                        <h3>Science &amp; Discovery</h3>
+                        <p class="room-content">Découvertes scientifiques</p>
+                        <p class="room-examples">Théorie de la relativité, pénicilline</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+
+                    <article class="room-card reveal">
+                        <div class="room-icon">⚙️</div>
+                        <h3>Technology &amp; Innovation</h3>
+                        <p class="room-content">Inventions technologiques</p>
+                        <p class="room-examples">Internet, ordinateur</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+
+                    <article class="room-card reveal">
+                        <div class="room-icon">🏅</div>
+                        <h3>Sports &amp; Records</h3>
+                        <p class="room-content">Exploits sportifs</p>
+                        <p class="room-examples">Records olympiques, exploits historiques</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+
+                    <article class="room-card room-card--sage reveal">
+                        <div class="room-icon">🩺</div>
+                        <h3>Medicine &amp; Health</h3>
+                        <p class="room-content">Réussites médicales</p>
+                        <p class="room-examples">Vaccins, transplantation</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+
+                    <article class="room-card reveal">
+                        <div class="room-icon">🏛️</div>
+                        <h3>Art &amp; Architecture</h3>
+                        <p class="room-content">Réalisations artistiques</p>
+                        <p class="room-examples">Tour Eiffel, grandes œuvres</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+
+                    <article class="room-card reveal">
+                        <div class="room-icon">⭐</div>
+                        <h3>Human Heroes</h3>
+                        <p class="room-content">Personnalités exceptionnelles</p>
+                        <p class="room-examples">Marie Curie, Nelson Mandela</p>
+                        <span class="room-arrow">Explorer →</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= NEWS / ACTUALITÉS ================= -->
+        <section class="news section" id="news">
+            <div class="container">
+                <div class="news-top">
+                    <div class="section-heading reveal">
+                        <p class="section-label">ACTUALITÉS DU MUSÉE</p>
+                        <h2>
+                            Nouvelles expositions,
+                            <br>
+                            <span>nouvelles découvertes.</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="news-slider" id="newsSlider">
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85" alt="Femme scientifique en laboratoire">
+                            <span class="news-tag">SCIENCE</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">01 · NOUVELLE EXPOSITION</p>
+                            <h3>Marie Curie, pionnière de la radioactivité</h3>
+                            <p>Deux prix Nobel, une vie consacrée à la science. Découvrez le parcours exceptionnel de celle qui a changé la physique et la médecine.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=85" alt="Carte numérique et réseau internet">
+                            <span class="news-tag">TECHNOLOGIE</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">02 · SALLE INNOVATION</p>
+                            <h3>De l’ordinateur à Internet : la révolution numérique</h3>
+                            <p>Comment deux inventions du XXe siècle ont transformé notre manière de vivre, d’apprendre et de communiquer.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=85" alt="Athlète en pleine course sur piste">
+                            <span class="news-tag">SPORT</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">03 · RECORDS &amp; EXPLOITS</p>
+                            <h3>Les records olympiques qui ont marqué l’histoire</h3>
+                            <p>Des performances qui repoussent les limites du corps humain et inspirent des générations entières.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=900&q=85" alt="Salle d’hôpital moderne et équipement médical">
+                            <span class="news-tag">MÉDECINE</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">04 · SANTÉ &amp; PROGRÈS</p>
+                            <h3>Vaccins et transplantations : sauver des millions de vies</h3>
+                            <p>Retour sur les avancées médicales qui ont transformé la santé publique à travers le monde.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=900&q=85" alt="Tour Eiffel vue depuis les quais de Seine">
+                            <span class="news-tag">ART</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">05 · ART &amp; ARCHITECTURE</p>
+                            <h3>La Tour Eiffel : un défi d’ingénierie devenu symbole</h3>
+                            <p>Une prouesse architecturale qui devait être temporaire et qui est devenue l’icône de Paris et de l’audace humaine.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=900&q=85" alt="Portrait historique et engagement humain">
+                            <span class="news-tag">HÉROS</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">06 · HUMAN HEROES</p>
+                            <h3>Nelson Mandela : la dignité comme arme</h3>
+                            <p>Le parcours d’un homme qui a transformé la lutte contre l’apartheid en un message universel de paix et de justice.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=85" alt="La Terre vue depuis l’espace" onerror="this.onerror=null;this.src='../assets/humanity_360_images/celebrons_hier_inspirons_demain.png'">
+                            <span class="news-tag">ESPACE</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">07 · EXPLORATION SPATIALE</p>
+                            <h3>De Spoutnik à la Lune : l’aventure spatiale</h3>
+                            <p>Du premier satellite en 1957 aux premiers pas sur la Lune en 1969, revivez la conquête de l’espace et l’ambition de repousser nos frontières.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="../assets/humanity_360_images/celebrons_hier_inspirons_demain.png" alt="Des personnes réunies devant le globe terrestre">
+                            <span class="news-tag">MUSÉE</span>
+                        </div>
+                        <div class="news-content">
+                            <p class="news-date">08 · LA VISION HUMANITY 360</p>
+                            <h3>Célébrons hier, inspirons demain</h3>
+                            <p>Le musée relie les grandes réussites du passé aux idées qui construiront l’avenir, pour que chacun s’y retrouve et s’en inspire.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <p class="section-label">CONTACT</p>
+                        <h2>Une idée, une exposition ?<br><span>Parlons-en.</span></h2>
+                        <p class="contact-sub">
+                            Une question, une proposition d’exposition ou une collaboration autour
+                            de HUMANITY 360 ? Laissez-nous un message.
+                        </p>
+                    </div>
+
+                    <div class="contact-form-wrap reveal">
+                        <form class="contact-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="username">Nom</label>
+                                    <input type="text" id="username" name="username" autocomplete="name" placeholder="Votre nom">
+                                </div>
+                                <div class="form-group">
+                                    <label for="topic">Sujet</label>
+                                    <input type="text" id="topic" name="topic" placeholder="Sujet du message">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" autocomplete="email" required placeholder="exemple@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-submit">Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="brand">
+                    <span class="brand-mark">360</span>
+                    <span>HUMANITY<span> 360</span></span>
+                </a>
+                <p>Musée des réussites de l’Humanité.<br>Explorer le passé, imaginer demain.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explorer</h4>
+                <a href="#home">Accueil</a>
+                <a href="#museum">Le musée</a>
+                <a href="#rooms">Les salles</a>
+                <a href="#news">Actualités</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Les salles</h4>
+                <a href="#rooms">Science &amp; Discovery</a>
+                <a href="#rooms">Technology &amp; Innovation</a>
+                <a href="#rooms">Sports &amp; Records</a>
+                <a href="#rooms">Medicine &amp; Health</a>
+                <a href="#rooms">Art &amp; Architecture</a>
+                <a href="#rooms">Human Heroes</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <a href="#contact">Nous contacter</a>
+                <a href="#home">HUMANITY 360</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 HUMANITY 360. Tous droits réservés.</p>
+            <div><a href="#home">Retour en haut ↑</a></div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../assets/js/script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.querySelector(".contact-form");
+    if (!form) return;
+
+    form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const data = {
+            username: (form.username?.value || "").trim(),
+            topic: (form.topic?.value || "").trim(),
+            email: (form.email?.value || "").trim(),
+            message: (form.message?.value || "").trim(),
+        };
+
+        if (!data.email) {
+            Swal.fire("E-mail requis", "Veuillez renseigner votre e-mail.", "warning");
+            return;
+        }
+
+        const btn = form.querySelector('button[type="submit"]');
+        const original = btn ? btn.textContent : "Envoyer";
+        if (btn) { btn.disabled = true; btn.textContent = "Envoi..."; }
+
+        try {
+            const res = await fetch(${window.H360.API}/contacts, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data),
+            });
+            if (!res.ok) {
+                const err = await res.json().catch(() => ({}));
+                throw new Error(err.message || "Erreur d'envoi");
+            }
+            Swal.fire("Merci !", "Votre message a bien été envoyé.", "success");
+            form.reset();
+        } catch (err) {
+            Swal.fire("Erreur", err.message, "error");
+        } finally {
+            if (btn) { btn.disabled = false; btn.textContent = original; }
+        }
+    });
+});
+</script>
+
+    <!-- ================= GUIDE IA : bouton flottant ================= -->
+    <button class="ai-fab" id="aiFab" type="button" aria-haspopup="dialog" aria-controls="aiOverlay" aria-label="Ouvrir le guide IA">
+        <span class="ai-fab-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2z"/><path d="M19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z"/></svg>
+        </span>
+        <span class="ai-fab-label">Guide IA</span>
+    </button>
+
+    <script src="../assets/js/ai-widget.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

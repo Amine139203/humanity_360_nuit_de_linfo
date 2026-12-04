@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Connexion | HUMANITY 360</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Auth CSS -->
+    <link rel="stylesheet" href="../assets/css/auth.css">
+    <script src="../assets/js/config.js"></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+
+        <div class="container nav-inner">
+
+            <a href="./index.html" class="brand">
+                <span class="brand-mark">360</span>
+                <span>HUMANITY<span> 360</span></span>
+            </a>
+
+            <a href="./index.html" class="back-home">
+                <span>←</span>
+                Retour à l'accueil
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= AUTH PAGE ================= -->
+    <main class="auth-page">
+
+        <div class="auth-container">
+
+            <!-- ================= LEFT SIDE ================= -->
+            <section class="auth-intro">
+
+                <div class="intro-decoration decoration-one"></div>
+                <div class="intro-decoration decoration-two"></div>
+
+                <div class="intro-content">
+
+                    <div class="ai-badge">
+                        <span>✦</span>
+                        L'expérience musée
+                    </div>
+
+                    <h1>
+                        Explorez.<br>
+                        <span>Découvrez.</span><br>
+                        Apprenez.
+                    </h1>
+
+                    <p>
+                        HUMANITY 360 vous donne accès au musée numérique des plus grandes réussites humaines. 
+                        Sauvegardez vos expositions favorites, personnalisez votre parcours de visite et 
+                        suivez votre progression.
+                    </p>
+
+                    <div class="intro-features">
+
+                        <!-- Feature 1 -->
+                        <div class="intro-feature">
+                            <div class="feature-icon">✦</div>
+                            <div>
+                                <strong>Parcours personnalisé</strong>
+                                <span>Adapté à vos centres d'intérêt</span>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="intro-feature">
+                            <div class="feature-icon">↗</div>
+                            <div>
+                                <strong>Suivi de visite</strong>
+                                <span>Retrouvez vos expositions</span>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="intro-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <strong>Contenu exclusif</strong>
+                                <span>Accédez aux archives complètes</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Bottom text -->
+                <div class="intro-bottom">
+                    <span>Explorer</span>
+                    <span class="line"></span>
+                    <span>Comprendre</span>
+                    <span class="line"></span>
+                    <span>Partager</span>
+                </div>
+
+            </section>
+
+
+            <!-- ================= RIGHT SIDE ================= -->
+            <section class="auth-card">
+
+                <div class="auth-card-inner">
+
+                    <!-- ================= LOGIN ================= -->
+                    <div class="auth-form login-form active">
+
+                        <div class="form-heading">
+
+                            <div class="small-mark">360</div>
+
+                            <span class="section-label">BON RETOUR</span>
+
+                            <h2>
+                                Ravi de vous<br>
+                                <span>revoir.</span>
+                            </h2>
+
+                            <p>
+                                Connectez-vous pour continuer votre exploration.
+                            </p>
+
+                        </div>
+
+                        <!-- Login Form -->
+                        <form id="loginForm">
+
+                            <!-- Email -->
+                            <div class="input-group">
+                                <label for="loginEmail">Adresse e-mail</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">@</span>
+                                    <input type="email" id="loginEmail" placeholder="vous@exemple.com" required>
+                                </div>
+                            </div>
+
+                            <!-- Password -->
+                            <div class="input-group">
+                                <label for="loginPassword">Mot de passe</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌁</span>
+                                    <input type="password" id="loginPassword" placeholder="Entrez votre mot de passe" required>
+                                    <button type="button" class="password-toggle" onclick="togglePassword('loginPassword', this)">◉</button>
+                                </div>
+                            </div>
+
+                            <!-- Forgot password -->
+                            <div class="form-options">
+                                <a href="#" id="forgotPasswordLink" class="forgot">Mot de passe oublié ?</a>
+                            </div>
+
+                            <!-- Submit -->
+                            <button type="submit" class="submit-btn">
+                                <span>Se connecter</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+
+                        </form>
+
+                        <!-- Switch to register -->
+                        <p class="switch-text">
+                            Pas encore de compte ?
+                            <button type="button" onclick="showRegister()">Créer un compte</button>
+                        </p>
+
+                    </div>
+
+
+                    <!-- ================= REGISTER ================= -->
+                    <div class="auth-form register-form">
+
+                        <div class="form-heading">
+                            <div class="small-mark">✦</div>
+                            <span class="section-label">REJOIGNEZ-NOUS</span>
+                            <h2>
+                                Créez votre<br>
+                                <span>profil de visiteur.</span>
+                            </h2>
+                            <p>
+                                Inscrivez-vous pour personnaliser votre expérience au musée.
+                            </p>
+                        </div>
+
+                        <!-- Register Form -->
+                        <form id="registerForm">
+
+                            <!-- Username -->
+                            <div class="input-group">
+                                <label for="username">Nom d'utilisateur</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">◯</span>
+                                    <input type="text" id="username" placeholder="Votre nom" required>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="input-group">
+                                <label for="phone">Numéro de téléphone</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">☎</span>
+                                    <input type="tel" id="phone" placeholder="+216 12 345 678" pattern="^\+?[0-9\s\-()]{8,20}$" required>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="input-group">
+                                <label for="registerEmail">Adresse e-mail</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">@</span>
+                                    <input type="email" id="registerEmail" placeholder="vous@exemple.com" required>
+                                </div>
+                            </div>
+
+                            <!-- Password -->
+                            <div class="input-group">
+                                <label for="registerPassword">Mot de passe</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌁</span>
+                                    <input type="password" id="registerPassword" placeholder="Créez un mot de passe fort" required>
+                                    <button type="button" class="password-toggle" onclick="togglePassword('registerPassword', this)">◉</button>
+                                </div>
+                            </div>
+
+                            <!-- Submit -->
+                            <button type="submit" class="submit-btn">
+                                <span>Créer mon compte</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+
+                        </form>
+
+                        <!-- Switch to login -->
+                        <p class="switch-text">
+                            Déjà un compte ?
+                            <button type="button" onclick="showLogin()">Se connecter</button>
+                        </p>
+
+                    </div>
+
+
+                    <!-- ================= EMAIL VERIFICATION ================= -->
+                    <div class="verification-form" id="verificationForm">
+
+                        <div class="verification-icon">✉</div>
+
+                        <span class="eyebrow">VÉRIFICATION DE L'E-MAIL</span>
+
+                        <h2>Vérifiez votre boîte.</h2>
+
+                        <p class="verification-text">
+                            Nous avons envoyé un code à 4 chiffres à
+                            <strong id="verificationEmail"></strong>
+                        </p>
+
+                        <form id="verifyCodeForm">
+                            <div class="input-group">
+                                <label for="verificationCode">Code de vérification</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌗</span>
+                                    <input type="text" id="verificationCode" maxlength="4" inputmode="numeric" autocomplete="one-time-code" placeholder="0000">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <span>Vérifier l'e-mail</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </form>
+
+                        <div class="verification-footer">
+                            <p>Vous n'avez pas reçu le code ?</p>
+                            <button type="button" class="text-btn" id="resendCodeBtn">Renvoyer le code</button>
+                            <button type="button" class="back-auth-btn" onclick="showRegister()">← Retour à l'inscription</button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ================= FORGOT PASSWORD ================= -->
+                    <div class="forgot-form" id="forgotForm">
+
+                        <div class="verification-icon">🔐</div>
+
+                        <span class="eyebrow">RÉCUPÉRATION DU MOT DE PASSE</span>
+
+                        <h2>Réinitialisez.</h2>
+
+                        <p class="verification-text">
+                            Entrez votre e-mail et nous vous enverrons un code de vérification.
+                        </p>
+
+                        <form id="forgotEmailForm">
+                            <div class="input-group">
+                                <label for="forgotEmail">Adresse e-mail</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">@</span>
+                                    <input type="email" id="forgotEmail" placeholder="vous@exemple.com">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <span>Envoyer le code</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </form>
+
+                        <div class="verification-footer">
+                            <button type="button" class="back-auth-btn" onclick="showLogin()">← Retour à la connexion</button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ================= RESET PASSWORD ================= -->
+                    <div class="reset-form" id="resetForm">
+
+                        <div class="verification-icon">✓</div>
+
+                        <span class="eyebrow">NOUVEAU MOT DE PASSE</span>
+
+                        <h2>Créez un mot de passe.</h2>
+
+                        <p class="verification-text">
+                            Entrez le code envoyé à
+                            <strong id="resetEmail"></strong>
+                        </p>
+
+                        <form id="resetPasswordForm">
+
+                            <!-- Verification code -->
+                            <div class="input-group">
+                                <label for="resetCode">Code de vérification</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌗</span>
+                                    <input type="text" id="resetCode" maxlength="4" inputmode="numeric" placeholder="0000">
+                                </div>
+                            </div>
+
+                            <!-- New password -->
+                            <div class="input-group">
+                                <label for="newPassword">Nouveau mot de passe</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌁</span>
+                                    <input type="password" id="newPassword" placeholder="Entrez le nouveau mot de passe">
+                                    <button type="button" class="password-toggle" onclick="togglePassword('newPassword', this)">◉</button>
+                                </div>
+                            </div>
+
+                            <!-- Confirm password -->
+                            <div class="input-group">
+                                <label for="confirmPassword">Confirmer le mot de passe</label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">⌁</span>
+                                    <input type="password" id="confirmPassword" placeholder="Confirmez le mot de passe">
+                                    <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword', this)">◉</button>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <span>Réinitialiser</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+
+                        </form>
+
+                        <div class="verification-footer">
+                            <button type="button" class="text-btn" id="resendResetCodeBtn">Renvoyer le code</button>
+                            <button type="button" class="back-auth-btn" onclick="showLogin()">← Retour à la connexion</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Auth JavaScript -->
+    <script src="../assets/js/auth.js"></script>
+</body>
+
+</html>

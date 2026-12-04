@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2F3B30">
+    <title>Guide IA | HUMANITY 360</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #B58A45;
+            --gold-light: #D4B477;
+            --gold-soft: #E9DCC2;
+            --cream: #F1EDE4;
+            --cream-light: #FAF8F3;
+            --terracotta: #B96F5D;
+            --terracotta-dark: #965344;
+            --terracotta-soft: #F1DED7;
+            --sage: #465744;
+            --sage-light: #71816A;
+            --sage-dark: #2F3B30;
+            --sage-soft: #E2E8DE;
+            --charcoal: #292D28;
+            --muted: #74766D;
+            --border: #E5DED2;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body { height: 100%; }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: var(--charcoal);
+            background: var(--cream-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .chat {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            max-width: 920px;
+            margin: 0 auto;
+            background: var(--cream-light);
+        }
+
+        /* ---------- En-tête ---------- */
+        .chat-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 14px 14px 0;
+            padding: 14px 18px;
+            color: var(--cream-light);
+            background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+            border: 1px solid rgba(212, 180, 119, .45);
+            border-radius: 24px;
+            box-shadow: 0 10px 24px rgba(47, 59, 48, .18);
+        }
+
+        .mark {
+            width: 40px;
+            height: 40px;
+            flex: 0 0 auto;
+            display: grid;
+            place-items: center;
+            color: var(--sage-dark);
+            background: var(--gold-light);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(212, 180, 119, .25);
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .chat-title { flex: 1; min-width: 0; }
+
+        .chat-title h1 {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .chat-title p {
+            font-size: 13px;
+            color: rgba(250, 248, 243, .7);
+        }
+
+        .icon-btn {
+            width: 38px;
+            height: 38px;
+            display: grid;
+            place-items: center;
+            flex: 0 0 auto;
+            color: var(--cream-light);
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(255, 255, 255, .2);
+            border-radius: 50%;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background .2s ease;
+        }
+
+        .icon-btn:hover { background: rgba(255, 255, 255, .18); }
+        .icon-btn svg { width: 18px; height: 18px; }
+
+        /* Bouton fermer visible seulement dans la fenêtre flottante, lien retour seulement en page seule */
+        body.embedded .back-link { display: none; }
+        body:not(.embedded) .close-btn { display: none; }
+
+        /* ---------- Messages ---------- */
+        .messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 26px 22px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            scroll-behavior: smooth;
+        }
+
+        .msg {
+            display: flex;
+            gap: 10px;
+            max-width: 86%;
+        }
+
+        .msg.bot { align-self: flex-start; }
+        .msg.user { align-self: flex-end; flex-direction: row-reverse; }
+
+        .avatar {
+            width: 32px;
+            height: 32px;
+            flex: 0 0 auto;
+            display: grid;
+            place-items: center;
+            margin-top: 2px;
+            color: #fff;
+            background: linear-gradient(145deg, var(--sage-light), var(--sage-dark));
+            border: 1px solid rgba(212, 180, 119, .55);
+            border-radius: 50%;
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .bubble {
+            padding: 12px 16px;
+            font-size: 15px;
+            line-height: 1.65;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .msg.bot .bubble {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 4px 18px 18px 18px;
+        }
+
+        .msg.user .bubble {
+            color: #fff;
+            background: var(--terracotta);
+            border-radius: 18px 4px 18px 18px;
+        }
+
+        .msg.error .bubble {
+            background: var(--terracotta-soft);
+            border-color: var(--terracotta);
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .links a {
+            display: inline-block;
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--sage-dark);
+            background: var(--sage-soft);
+            border-radius: 999px;
+            text-decoration: none;
+            transition: background .2s ease, color .2s ease;
+        }
+
+        .links a:hover { color: #fff; background: var(--sage); }
+
+        /* Indicateur de frappe */
+        .typing .bubble { display: flex; gap: 5px; padding: 16px; }
+
+        .typing i {
+            width: 7px;
+            height: 7px;
+            background: var(--sage-light);
+            border-radius: 50%;
+            animation: blink 1.2s infinite ease-in-out;
+        }
+
+        .typing i:nth-child(2) { animation-delay: .15s; }
+        .typing i:nth-child(3) { animation-delay: .3s; }
+
+        @keyframes blink {
+            0%, 80%, 100% { opacity: .25; }
+            40% { opacity: 1; }
+        }
+
+        /* ---------- Suggestions ---------- */
+        .suggestions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 6px 22px 10px;
+        }
+
+        .suggestions:empty { display: none; }
+
+        .suggestions button {
+            padding: 8px 15px;
+            font: inherit;
+            font-size: 13.5px;
+            color: var(--sage-dark);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            cursor: pointer;
+            transition: border-color .2s ease, background .2s ease;
+        }
+
+        .suggestions button:hover {
+            background: var(--gold-soft);
+            border-color: var(--gold);
+        }
+
+        /* ---------- Saisie ---------- */
+        .composer {
+            display: flex;
+            align-items: flex-end;
+            gap: 10px;
+            padding: 14px 22px 20px;
+            background: var(--cream-light);
+            border-top: 1px solid var(--border);
+        }
+
+        .composer textarea {
+            flex: 1;
+            max-height: 140px;
+            padding: 12px 16px;
+            font: inherit;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            resize: none;
+            outline: none;
+            transition: border-color .2s ease, box-shadow .2s ease;
+        }
+
+        .composer textarea:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(181, 138, 69, .18);
+        }
+
+        .send {
+            width: 46px;
+            height: 46px;
+            flex: 0 0 auto;
+            display: grid;
+            place-items: center;
+            color: #fff;
+            background: var(--terracotta);
+            border: 0;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background .2s ease;
+        }
+
+        .send:hover:not(:disabled) { background: var(--terracotta-dark); }
+        .send:disabled { opacity: .45; cursor: not-allowed; }
+        .send svg { width: 20px; height: 20px; }
+
+        :focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        /* Dans la fenêtre flottante, le chat occupe toute la largeur */
+        body.embedded .chat { max-width: none; }
+
+        @media (max-width: 600px) {
+            .chat-header { margin: 8px 8px 0; padding: 12px 14px; border-radius: 20px; }
+            .messages, .composer { padding-left: 14px; padding-right: 14px; }
+            .suggestions { padding-left: 14px; padding-right: 14px; }
+            .msg { max-width: 94%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .messages { scroll-behavior: auto; }
+            .typing i { animation: none; opacity: .6; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="chat" aria-label="Discussion avec le guide IA">
+        <header class="chat-header">
+            <span class="mark" aria-hidden="true">360</span>
+            <div class="chat-title">
+                <h1>Guide IA</h1>
+                <p>Posez vos questions sur le musée et ses six salles</p>
+            </div>
+
+            <!-- Page seule : retour au site -->
+            <a class="icon-btn back-link" href="index.html" aria-label="Retour à l’accueil">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+            </a>
+
+            <!-- Fenêtre flottante : fermer -->
+            <button class="icon-btn close-btn" id="closeBtn" type="button" aria-label="Fermer la discussion">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </header>
+
+        <div class="messages" id="messages" role="log" aria-live="polite"></div>
+
+        <div class="suggestions" id="suggestions"></div>
+
+        <form class="composer" id="composer" autocomplete="off">
+            <textarea id="input" rows="1" maxlength="1000" placeholder="Écrivez votre question…" aria-label="Votre message"></textarea>
+            <button class="send" id="sendBtn" type="submit" aria-label="Envoyer" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg>
+            </button>
+        </form>
+    </main>
+
+    <script>
+    (function () {
+        "use strict";
+
+        /* =====================================================
+           CONFIG
+           Laissez CHAT_API_URL vide pour utiliser les réponses
+           locales du guide. Pour brancher une vraie IA, indiquez
+           l’URL de votre route backend, ex :
+           "http://localhost:3000/api/chat"
+           Elle doit recevoir { message, history } en POST (JSON)
+           et renvoyer { reply: "..." }.
+        ===================================================== */
+        const CHAT_API_URL = "http://localhost:5000/api/chat";
+
+        const embedded = window.parent !== window;
+        if (embedded) document.body.classList.add("embedded");
+
+        const messagesEl = document.getElementById("messages");
+        const suggestionsEl = document.getElementById("suggestions");
+        const form = document.getElementById("composer");
+        const input = document.getElementById("input");
+        const sendBtn = document.getElementById("sendBtn");
+        const closeBtn = document.getElementById("closeBtn");
+
+        const history = [];
+        let busy = false;
+
+        /* ---------- Communication avec index.html ---------- */
+        function askParentToClose() {
+            window.parent.postMessage({ type: "ai-chat:close" }, "*");
+        }
+
+        closeBtn.addEventListener("click", askParentToClose);
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && embedded) askParentToClose();
+        });
+
+        window.addEventListener("message", (e) => {
+            if (e.data && e.data.type === "ai-chat:focus") input.focus();
+        });
+
+        /* ---------- Base de connaissances locale ---------- */
+        const LINK_MUSEUM = { label: "Ouvrir le Musée Virtuel", href: "museum.html" };
+        const LINK_ROOMS = { label: "Voir les salles", href: "index.html#rooms" };
+        const LINK_CONTACT = { label: "Nous contacter", href: "index.html#contact" };
+        const LINK_LOGIN = { label: "Se connecter", href: "auth.html" };
+
+        const KB = [
+            {
+                keys: ["bonjour", "salut", "hello", "coucou", "bonsoir"],
+                reply: "Bonjour et bienvenue chez HUMANITY 360. Je peux vous présenter le musée, ses six salles ou vous orienter vers la bonne page. Que souhaitez-vous découvrir ?"
+            },
+            {
+                keys: ["merci"],
+                reply: "Avec plaisir. N’hésitez pas si vous avez d’autres questions sur le musée."
+            },
+            {
+                keys: ["salle", "categorie", "rubrique", "six"],
+                reply: "Le musée compte six catégories :\n• Science & Discovery : théorie de la relativité, pénicilline\n• Technology & Innovation : Internet, ordinateur\n• Sports & Records : records olympiques, exploits historiques\n• Medicine & Health : vaccins, transplantation\n• Art & Architecture : Tour Eiffel, grandes œuvres\n• Human Heroes : Marie Curie, Nelson Mandela\n\nChacune contient des expositions avec images, dates, descriptions et sources.",
+                links: [LINK_ROOMS, LINK_MUSEUM]
+            },
+            {
+                keys: ["musee", "humanity", "propos", "presentation", "quoi"],
+                reply: "HUMANITY 360 est un musée numérique interactif qui célèbre les grandes réalisations humaines : sciences, technologies, sports, médecine, art et figures héroïques. L’idée est d’explorer le passé pour imaginer demain.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["science", "relativite", "einstein", "penicilline", "fleming", "decouverte"],
+                reply: "La salle Science & Discovery rassemble les grandes découvertes scientifiques, comme la théorie de la relativité d’Einstein ou la pénicilline, découverte par Alexander Fleming en 1928.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["technologie", "internet", "ordinateur", "innovation", "invention", "numerique"],
+                reply: "La salle Technology & Innovation retrace les inventions qui ont transformé notre quotidien, notamment l’ordinateur et Internet. Une exposition est consacrée à la révolution numérique et à son impact sur la façon d’apprendre et de communiquer.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["sport", "olympique", "record", "exploit", "athlete"],
+                reply: "La salle Sports & Records présente les exploits sportifs et les records olympiques qui repoussent les limites du corps humain et inspirent de nouvelles générations.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["medecine", "sante", "vaccin", "transplantation", "greffe", "medical"],
+                reply: "La salle Medicine & Health revient sur les avancées médicales majeures, en particulier les vaccins et la transplantation, qui ont sauvé des millions de vies.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["art", "architecture", "eiffel", "oeuvre", "monument"],
+                reply: "La salle Art & Architecture met en avant les grandes réalisations artistiques. La Tour Eiffel, conçue pour être temporaire en 1889, est devenue l’icône de Paris et un symbole de l’audace humaine.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["heros", "heroes", "curie", "mandela", "personnalite", "personnage"],
+                reply: "La salle Human Heroes honore des personnalités exceptionnelles. Marie Curie a reçu deux prix Nobel pour ses travaux sur la radioactivité, et Nelson Mandela a fait de la lutte contre l’apartheid un message universel de paix et de justice.",
+                links: [LINK_MUSEUM]
+            },
+            {
+                keys: ["actualite", "exposition", "nouveaute", "nouvelle"],
+                reply: "La section Actualités présente les nouvelles expositions : Marie Curie, la révolution numérique, les records olympiques, les vaccins et transplantations, la Tour Eiffel et Nelson Mandela.",
+                links: [{ label: "Voir les actualités", href: "index.html#news" }]
+            },
+            {
+                keys: ["connexion", "connecter", "compte", "inscription", "inscrire", "profil", "login"],
+                reply: "Vous pouvez vous connecter ou créer un compte depuis la page de connexion. Une fois connecté, vous accédez à votre profil.",
+                links: [LINK_LOGIN]
+            },
+            {
+                keys: ["contact", "contacter", "ecrire", "message", "proposition", "collaboration"],
+                reply: "Pour une question, une proposition d’exposition ou une collaboration, utilisez le formulaire de contact en bas de la page d’accueil.",
+                links: [LINK_CONTACT]
+            },
+            {
+                keys: ["visite", "visiter", "virtuel", "explorer", "commencer", "3d"],
+                reply: "Pour explorer le musée, ouvrez le Musée Virtuel : vous y parcourez les expositions de chaque catégorie.",
+                links: [LINK_MUSEUM]
+            }
+        ];
+
+        const FALLBACK = {
+            reply: "Je n’ai pas bien compris votre question. Je peux vous parler du musée, de ses six salles (science, technologie, sport, médecine, art, héros), des actualités ou de la connexion. Essayez par exemple « Que contient la salle Science ? ».",
+            links: [LINK_ROOMS]
+        };
+
+        const SUGGESTIONS = [
+            "Quelles sont les six salles ?",
+            "Qui était Marie Curie ?",
+            "Comment visiter le musée ?",
+            "Comment vous contacter ?"
+        ];
+
+        function normalize(text) {
+            return text
+                .toLowerCase()
+                .normalize("NFD")
+                .replace(/[\u0300-\u036f]/g, "")
+                .replace(/œ/g, "oe")
+                .replace(/[^a-z0-9\s]/g, " ");
+        }
+
+        function localAnswer(message) {
+            const words = normalize(message).split(/\s+/).filter(Boolean);
+            let best = null;
+            let bestScore = 0;
+
+            KB.forEach((entry) => {
+                let score = 0;
+                entry.keys.forEach((key) => {
+                    if (words.some((w) => w === key || (key.length > 4 && w.startsWith(key)))) score++;
+                });
+                if (score > bestScore) { bestScore = score; best = entry; }
+            });
+
+            return best || FALLBACK;
+        }
+
+        async function getAnswer(message) {
+            if (!CHAT_API_URL) {
+                await new Promise((r) => setTimeout(r, 550));
+                return localAnswer(message);
+            }
+
+            const res = await fetch(CHAT_API_URL, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message, history })
+            });
+
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            return { reply: data.reply || data.message || "Je n’ai pas reçu de réponse." };
+        }
+
+        /* ---------- Affichage ---------- */
+        function addMessage(role, text, links, isError) {
+            const wrap = document.createElement("div");
+            wrap.className = "msg " + role + (isError ? " error" : "");
+
+            if (role === "bot") {
+                const av = document.createElement("span");
+                av.className = "avatar";
+                av.setAttribute("aria-hidden", "true");
+                av.textContent = "360";
+                wrap.appendChild(av);
+            }
+
+            const bubble = document.createElement("div");
+            bubble.className = "bubble";
+            bubble.textContent = text;
+
+            if (links && links.length) {
+                const box = document.createElement("div");
+                box.className = "links";
+                links.forEach((l) => {
+                    const a = document.createElement("a");
+                    a.href = l.href;
+                    a.textContent = l.label;
+                    if (embedded) {
+                        // Dans la fenêtre flottante : on ferme le chat puis la page parente navigue
+                        a.addEventListener("click", (e) => {
+                            e.preventDefault();
+                            window.parent.postMessage({ type: "ai-chat:navigate", href: l.href }, "*");
+                        });
+                    }
+                    box.appendChild(a);
+                });
+                bubble.appendChild(box);
+            }
+
+            wrap.appendChild(bubble);
+            messagesEl.appendChild(wrap);
+            messagesEl.scrollTop = messagesEl.scrollHeight;
+            return wrap;
+        }
+
+        function addTyping() {
+            const wrap = document.createElement("div");
+            wrap.className = "msg bot typing";
+            wrap.innerHTML = '<span class="avatar" aria-hidden="true">360</span><div class="bubble" aria-label="Le guide écrit"><i></i><i></i><i></i></div>';
+            messagesEl.appendChild(wrap);
+            messagesEl.scrollTop = messagesEl.scrollHeight;
+            return wrap;
+        }
+
+        async function send(text) {
+            text = text.trim();
+            if (!text || busy) return;
+
+            busy = true;
+            sendBtn.disabled = true;
+            suggestionsEl.innerHTML = "";
+
+            addMessage("user", text);
+            history.push({ role: "user", content: text });
+            input.value = "";
+            autosize();
+
+            const typing = addTyping();
+
+            try {
+                const answer = await getAnswer(text);
+                typing.remove();
+                addMessage("bot", answer.reply, answer.links);
+                history.push({ role: "assistant", content: answer.reply });
+            } catch (err) {
+                typing.remove();
+                addMessage(
+                    "bot",
+                    "Le service de discussion ne répond pas. Vérifiez que le serveur est démarré, puis réessayez.",
+                    null,
+                    true
+                );
+            } finally {
+                busy = false;
+                sendBtn.disabled = !input.value.trim();
+                input.focus();
+            }
+        }
+
+        function autosize() {
+            input.style.height = "auto";
+            input.style.height = Math.min(input.scrollHeight, 140) + "px";
+        }
+
+        input.addEventListener("input", () => {
+            autosize();
+            sendBtn.disabled = busy || !input.value.trim();
+        });
+
+        input.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" && !e.shiftKey) {
+                e.preventDefault();
+                send(input.value);
+            }
+        });
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            send(input.value);
+        });
+
+        /* ---------- Démarrage ---------- */
+        addMessage(
+            "bot",
+            "Bienvenue au musée HUMANITY 360. Je suis votre guide : je réponds à vos questions sur les six salles, les expositions et le site."
+        );
+
+        SUGGESTIONS.forEach((s) => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.textContent = s;
+            b.addEventListener("click", () => send(s));
+            suggestionsEl.appendChild(b);
+        });
+
+        if (!embedded) input.focus();
+    })();
+    </script>
+</body>
+</html>

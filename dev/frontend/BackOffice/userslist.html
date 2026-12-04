@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HUMANITY 360 | Users</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/css/index.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">360</span>
+                <span>HUMANITY<span> 360</span></span>
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle" type="button">☰</button>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar" id="adminInitial">A</div>
+            <div class="profile-info">
+                <strong id="adminName">Admin</strong>
+                <small id="adminRole">Curator</small>
+            </div>
+        </div>
+        
+
+        <nav class="sidebar-nav">
+            <p class="nav-label">MAIN</p>
+            <a href="index.html" class="nav-item">
+                <span class="nav-icon">◆</span><span>Dashboard</span>
+            </a>
+            <a href="userslist.html" class="nav-item active">
+                <span class="nav-icon">◈</span><span>Visiteurs</span>
+                <span class="nav-count" id="countUsers">0</span>
+            </a>
+            <a href="contacts.html" class="nav-item">
+                <span class="nav-icon">✉</span><span>Messages</span>
+                <span class="nav-count" id="countContacts">0</span>
+            </a>
+                        <a href="salles.html" class="nav-item">
+                <span class="nav-icon">🏛️</span><span>Salles</span>
+                <span class="nav-count" id="countSalles">0</span>
+            </a>
+
+            <p class="nav-label">ACCOUNT</p>
+            <a href="profile.html" class="nav-item">
+                <span class="nav-icon">◉</span><span>My Profile</span>
+            </a>
+
+            <p class="nav-label">SYSTEM</p>
+            <a href="../pages/index.html" class="nav-item">
+                <span class="nav-icon">↗</span><span>Back to museum</span>
+            </a>
+            <button type="button" class="nav-item nav-item--logout" id="logoutBtn">
+                <span class="nav-icon">⏻</span><span>Logout</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="sidebar-note">
+                <span class="note-icon">✦</span>
+                <div>
+                    <strong>HUMANITY 360</strong>
+                    <small>Admin panel v1.0</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button type="button" class="menu-toggle" id="menuToggle">☰</button>
+                <div>
+                    <p class="eyebrow">MANAGEMENT</p>
+                    <h1>Users</h1>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="topbar-avatar" id="topbarAvatar">A</div>
+            </div>
+
+        </header>
+
+
+
+        <div class="panel">
+
+            <div class="panel-header">
+                <div>
+                    <p class="section-label">ALL ACCOUNTS</p>
+                    <h2 id="usersHeading">Registered users</h2>
+                </div>
+
+                <div class="search-box">
+                    <input type="text" id="userSearch" placeholder="Search by name or email…">
+                </div>
+            </div>
+
+            <div class="table-wrap">
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Joined</th>
+                            <th class="th-actions">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <tr>
+                            <td colspan="5" class="td-empty">Loading…</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= SCRIPTS ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="./assets/js/session-admin.js"></script>
+    <script src="./assets/js/userslist.js"></script>
+
+</body>
+
+</html>

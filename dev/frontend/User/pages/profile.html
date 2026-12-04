@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil | HUMANITY 360</title>
+    <script src="../assets/js/auth-guard.js"></script>
+    <link rel="icon" type="image/svg+xml" href="../assets/humanity_360_images/brandak-logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/profile.css">
+    
+    <!-- Scripts globaux (Config + Navbar) -->
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/nav-auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="HUMANITY 360 - Accueil">
+                <span class="brand-mark">360</span>
+                <span>HUMANITY<span> 360</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#museum">A propos</a>
+                <a href="index.html#rooms">Les salles</a>
+                <a href="index.html#news">Actualités</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="museum.html">Musée Virtuel</a>
+            </nav>
+
+            <!-- Le conteneur dynamique pour l'auth -->
+            <div class="nav-actions" id="navActions"></div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= PROFILE HERO ================= -->
+        <section class="profile-header">
+            <div class="container profile-header-content">
+                <div>
+                    <p class="eyebrow">VOTRE ESPACE VISITEUR</p>
+                    <h1>Mon <span>Profil.</span></h1>
+                    <p class="header-description">
+                        Gérez vos informations personnelles et vos paramètres de sécurité 
+                        pour profiter pleinement de votre expérience au sein du musée HUMANITY 360.
+                    </p>
+                </div>
+
+                <div class="profile-intro">
+                    <div class="profile-avatar" id="profileAvatar">--</div>
+                    <div>
+                        <span>BIENVENUE</span>
+                        <strong id="profileName">Chargement...</strong>
+                        <small id="profileMemberSince">Membre depuis ----</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ACCOUNT SECTION ================= -->
+        <section class="account-section">
+            <div class="container">
+                <div class="account-layout">
+                    
+                    <!-- FORMULAIRE D'INFORMATIONS -->
+                    <div class="account-card">
+                        <div class="card-top">
+                            <div>
+                                <span class="card-label">DÉTAILS DU COMPTE</span>
+                                <h3>Informations personnelles</h3>
+                            </div>
+                            <div class="card-symbol">◌</div>
+                        </div>
+
+                        <div class="profile-fields">
+                            <!-- USERNAME -->
+                            <div class="profile-field">
+                                <div class="field-icon">@</div>
+                                <div class="field-content">
+                                    <label>Nom d'utilisateur</label>
+                                    <input type="text" id="username" value="" readonly>
+                                </div>
+                                <button class="edit-btn" data-target="username">Modifier</button>
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="profile-field">
+                                <div class="field-icon">@</div>
+                                <div class="field-content">
+                                    <label>Adresse e-mail</label>
+                                    <input type="email" id="email" value="" readonly>
+                                </div>
+                                <span class="verified">Vérifié</span>
+                            </div>
+
+                            <!-- PHONE -->
+                            <div class="profile-field">
+                                <div class="field-icon">☎</div>
+                                <div class="field-content">
+                                    <label>Numéro de téléphone</label>
+                                    <input type="tel" id="phone" value="" placeholder="Non renseigné" readonly>
+                                </div>
+                                <button class="edit-btn" data-target="phone">Modifier</button>
+                            </div>
+
+                            <!-- PASSWORD -->
+                            <div class="profile-field">
+                                <div class="field-icon">•••</div>
+                                <div class="field-content">
+                                    <label>Mot de passe</label>
+                                    <input type="password" id="password" value="********" readonly>
+                                </div>
+                                <button class="edit-btn" data-target="password">Changer</button>
+                            </div>
+                        </div>
+
+                        <div class="account-footer">
+                            <p>Dernière mise à jour : <strong id="lastUpdate">—</strong></p>
+                            <button class="save-btn" id="saveProfile">
+                                Enregistrer <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- CARTE DE STATUT LATÉRALE -->
+                    <div class="account-side">
+                        <div class="member-card">
+                            <div class="member-symbol">✓</div>
+                            <p class="section-label">STATUT DU VISITEUR</p>
+                            <h3>Membre <span>Actif.</span></h3>
+                            <p>
+                                Votre compte est actif. Vous pouvez sauvegarder
+                                vos expositions favorites et suivre votre progression
+                                dans le musée.
+                            </p>
+                            <div class="member-line"></div>
+                            <div class="member-meta">
+                                <span>TYPE DE COMPTE</span>
+                                <strong>Visiteur</strong>
+                            </div>
+                            <div class="member-meta">
+                                <span>INSCRIT DEPUIS</span>
+                                <strong id="memberSince">—</strong>
+                            </div>
+                        </div>
+
+                        <div class="security-card">
+                            <div class="security-icon">+</div>
+                            <div>
+                                <strong>Sécurité du compte</strong>
+                                <p>Vos données sont protégées.</p>
+                            </div>
+                            <span>Bon</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="contact">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark">360</span>
+                    <span>HUMANITY<span> 360</span></span>
+                </a>
+                <p>Musée des réussites de l'Humanité.<br>Explorer le passé, imaginer demain.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explorer</h4>
+                <a href="index.html">Accueil</a>
+                <a href="museum.html">Musée Virtuel</a>
+                <a href="profile.html">Mon Profil</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Mon Compte</h4>
+                <a href="profile.html">Profil</a>
+                <a href="auth.html">Déconnexion</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <a href="mailto:humanity360@example.com">humanity360@example.com</a>
+                <a href="#">Sousse, Tunisie</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 HUMANITY 360. Tous droits réservés.</p>
+            <div>
+                <a href="#">Confidentialité</a>
+                <a href="#">Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <button class="ai-fab" id="aiFab" type="button" aria-haspopup="dialog" aria-controls="aiOverlay" aria-label="Ouvrir le guide IA">
+        <span class="ai-fab-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2z"/><path d="M19 15l.9 2.6 2.6.9-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z"/></svg>
+        </span>
+        <span class="ai-fab-label">Guide IA</span>
+    </button>
+
+    <!-- Scripts de page -->
+    <script src="../assets/js/ai-widget.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/profile.js"></script>
+</body>
+
+</html>
