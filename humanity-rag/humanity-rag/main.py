@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 import config
 import reminders
 from humanity_model import HumanityModel
-from utils import get_default_message
+from utils import get_default_message, call_llm  # <-- AJOUT DE call_llm ICI
 
 model = HumanityModel()
 
@@ -47,6 +47,10 @@ class ReminderIn(BaseModel):
     slug: Optional[str] = None
     phone: Optional[str] = None
     telegram_chat_id: Optional[str] = None
+
+
+class DocRequest(BaseModel):
+    text: str                          # Requête pour DocAgent
 
 
 @app.get("/api/health")
@@ -110,3 +114,33 @@ def delete_reminder(rid: int):
     if not reminders.delete(rid):
         raise HTTPException(404, "Rappel introuvable")
     return {"success": True}
+
+
+@app.post("/api/docagent")
+def docagent(req: DocRequest):
+    """Route dédiée à la correction et l'amélioration de texte (Défi DocAgent)."""
+    try:
+        # On crée un prompt spécifique pour la correction
+        prompt = f"""Tu es un assistant documentaire intelligent pour le musée HUMANITY 360.
+Ta mission est de corriger et d'améliorer le texte suivant.
+Règles :
+1. Corrige les fautes d'orthographe et de grammaire.
+2. Reformule les phrases pour les rendre plus claires et professionnelles.
+3. Structure le texte si nécessaire (listes, paragraphes).
+4. Ne raconte pas ta vie, renvoie UNIQUEMENT le texte corrigé final.
+
+Voici le texte à corriger :
+---
+{req.text}
+---
+"""
+        # On appelle Ollama
+        corrected = call_llm(prompt, system="Tu es un correcteur professionnel.", max_tokens=800)
+        
+        if not corrected:
+            return {"corrected_text": "Désolé, l'IA n'a pas pu générer de texte."}
+            
+        return {"corrected_text": corrected}
+    except Exception as exc:
+        print("[docagent] erreur:", exc)
+        return {"corrected_text": f"Une erreur est survenue : {exc}"}

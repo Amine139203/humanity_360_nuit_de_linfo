@@ -17,7 +17,7 @@ def call_llm(prompt: str, system: str = "", max_tokens: int | None = None) -> st
             "num_predict": max_tokens or config.LLM_MAX_TOKENS,
         },
     }
-    r = requests.post(f"{config.OLLAMA_URL}/api/generate", json=payload, timeout=120)
+    r = requests.post(f"{config.OLLAMA_URL}/api/generate", json=payload, timeout=400)
     r.raise_for_status()
     return r.json().get("response", "").strip()
 

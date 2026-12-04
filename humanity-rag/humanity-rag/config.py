@@ -12,9 +12,13 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # --- Modèles Ollama -------------------------------------------------------
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
-LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")
-# bge-m3 est multilingue (FR / EN / AR), contrairement à nomic-embed-text
-EMBED_MODEL = os.getenv("EMBED_MODEL", "bge-m3")
+
+# Le modèle de génération de texte (celui que tu as téléchargé)
+LLM_MODEL = os.getenv("LLM_MODEL", "llama3:8b")
+
+# Le modèle pour les embeddings (recherche dans les documents)
+EMBED_MODEL = os.getenv("EMBED_MODEL", "nomic-embed-text")
+
 LLM_MAX_TOKENS = int(os.getenv("LLM_MAX_TOKENS", "400"))
 LLM_TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0.2"))
 
